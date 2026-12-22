@@ -6,3 +6,5 @@ Tests for Director 6
 `begin-end-sprite.dir`: order in which the frame script and the sprites get `new`, `beginSprite` and `endSprite`
 
 `abort-send-sprite.dir`: which scripts `abort` ends when it is used in a handler called by `sendSprite` or `sendAllSprites`
+
+`send-sprite-fallback.dir`: which scripts get a message of `sendSprite` or `sendAllSprites` that the sprite does not handle
