@@ -8,3 +8,5 @@ Tests for Director 6 for Macintosh
 `abort-send-sprite.dir`: which scripts `abort` ends when it is used in a handler called by `sendSprite` or `sendAllSprites`
 
 `send-sprite-fallback.dir`: which scripts get a message of `sendSprite` or `sendAllSprites` that the sprite does not handle
+
+`put-after-member.dir`: whether `put ... after` and `put ... before` a variable with a cast member change the variable or the member
