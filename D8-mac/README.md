@@ -36,3 +36,5 @@ Tests for Director 8 for Macintosh
 `copy-pixels.dir`: `copyPixels()` between images: inks, blend, colors, mask, quads, depths
 
 `large-script.dir`: arguments and local variables of handlers after more than 64 KB of code in one script
+
+`image-shapes.dir`: `draw()`, `fill()` with shapes and borders, flood filling and `crop()` of images
