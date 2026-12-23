@@ -26,3 +26,5 @@ Tests for Director 6 for Macintosh
 `do-case.dir`: `case` statements and fields in strings for `do`
 
 `duplicate-empty.dir`: `duplicate` with an empty place of the cast as the source
+
+`handler-scope.dir`: a frame script and a movie script with a handler of the same name

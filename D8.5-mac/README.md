@@ -54,3 +54,5 @@ Tests for Director 8.5 for Macintosh
 `list-order.dir`: order of lists and mixed types in comparisons, sorting, `max` and `min`
 
 `duplicate-empty.dir`: `duplicate` with an empty place of the cast as the source
+
+`handler-scope.dir`: a frame script and a movie script with a handler of the same name
