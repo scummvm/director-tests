@@ -36,3 +36,5 @@ Tests for Director 7 for Macintosh
 `duplicate-member.dir`: `duplicate()` of cast members as a function, method and command
 
 `stage-picture.dir`: `the picture of the stage`, and which depth and palette a member gets with a picture
+
+`do-case.dir`: `case` statements and fields in strings for `do`
