@@ -46,3 +46,5 @@ Tests for Director 7 for Macintosh
 `duplicate-empty.dir`: `duplicate` with an empty place of the cast as the source
 
 `handler-scope.dir`: a frame script and a movie script with a handler of the same name
+
+`point-fractions.dir`: points and rects with fractions, `offset`, `inflate` and `map`
