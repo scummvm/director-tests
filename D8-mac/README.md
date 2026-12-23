@@ -18,3 +18,5 @@ Tests for Director 8 for Macintosh
 `put-variable.dir`: `put` and `delete` with local variables and arguments, and their chunks
 
 `list-count.dir`: the `count` property of lists and property lists
+
+`nested-lists.dir`: lists which are properties of lists and of script instances, with indexes and `count`
