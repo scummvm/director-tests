@@ -10,3 +10,5 @@ Tests for Director 7 for Macintosh
 `send-sprite-fallback.dir`: which scripts get a message of `sendSprite` or `sendAllSprites` that the sprite does not handle
 
 `put-after-member.dir`: whether `put ... after` and `put ... before` a variable with a cast member change the variable or the member
+
+`text-chunks.dir`: chunks with dot syntax, such as `v.word[2]`, of strings, fields and text cast members
