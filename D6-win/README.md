@@ -28,3 +28,5 @@ Tests for Director 6
 `handler-scope.dir`: a frame script and a movie script with a handler of the same name
 
 `point-fractions.dir`: points and rects with fractions, `offset`, `inflate` and `map`
+
+`field-box.dir`: text styles, box properties and `hilite` of fields and of parts of their text
