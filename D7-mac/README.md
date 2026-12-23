@@ -40,3 +40,5 @@ Tests for Director 7 for Macintosh
 `do-case.dir`: `case` statements and fields in strings for `do`
 
 `do-dots.dir`: dot syntax and assignments without `set` in strings for `do`
+
+`list-order.dir`: order of lists and mixed types in comparisons, sorting, `max` and `min`
