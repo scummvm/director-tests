@@ -16,3 +16,5 @@ Tests for Director 6
 `sprite-member-color.dir`: the colors and the type of a sprite in an empty channel once Lingo gives it a member
 
 `unpuppeted-sprite.dir`: when a sprite made by Lingo without `puppetSprite` is gone again
+
+`loose-scripts.dir`: when score scripts run whose statements are not in a handler

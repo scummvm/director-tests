@@ -26,3 +26,5 @@ Tests for Director 7 for Macintosh
 `unpuppeted-sprite.dir`: when a sprite made by Lingo without `puppetSprite` is gone again
 
 `picture-border.dir`: a bitmap loses the white border of a picture set by Lingo
+
+`loose-scripts.dir`: when score scripts run whose statements are not in a handler
