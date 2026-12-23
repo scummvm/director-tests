@@ -22,3 +22,5 @@ Tests for Director 8 for Macintosh
 `nested-lists.dir`: lists which are properties of lists and of script instances, with indexes and `count`
 
 `sprite-member-color.dir`: the colors and the type of a sprite in an empty channel once Lingo gives it a member
+
+`unpuppeted-sprite.dir`: when a sprite made by Lingo without `puppetSprite` is gone again

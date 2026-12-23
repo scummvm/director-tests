@@ -14,3 +14,5 @@ Tests for Director 6
 `put-variable.dir`: `put` and `delete` with local variables and arguments, and their chunks
 
 `sprite-member-color.dir`: the colors and the type of a sprite in an empty channel once Lingo gives it a member
+
+`unpuppeted-sprite.dir`: when a sprite made by Lingo without `puppetSprite` is gone again
