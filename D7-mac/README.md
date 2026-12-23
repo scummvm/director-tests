@@ -52,3 +52,5 @@ Tests for Director 7 for Macintosh
 `field-box.dir`: text styles, box properties and `hilite` of fields and of parts of their text
 
 `moveable-loc.dir`: positions of a moveable sprite which the score or Lingo also moves
+
+`scroll-field.dir`: `scrollTop`, `scrollByLine` and `scrollByPage` of fields
