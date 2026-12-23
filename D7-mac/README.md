@@ -32,3 +32,5 @@ Tests for Director 7 for Macintosh
 `loose-scripts-old.dir`: the same as loose-scripts.dir with Allow Outdated Lingo
 
 `large-script.dir`: arguments and local variables of handlers after more than 64 KB of code in one script
+
+`duplicate-member.dir`: `duplicate()` of cast members as a function, method and command

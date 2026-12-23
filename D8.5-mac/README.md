@@ -42,3 +42,5 @@ Tests for Director 8.5 for Macintosh
 `stage-image.dir`: `(the stage).image`: reading, drawing into it, and what sprites and updates do to it
 
 `image-masks.dir`: `createMask()`, `createMatte()` and `trimWhiteSpace()` of images
+
+`duplicate-member.dir`: `duplicate()` of cast members as a function, method and command
