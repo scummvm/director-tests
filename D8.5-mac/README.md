@@ -48,3 +48,5 @@ Tests for Director 8.5 for Macintosh
 `stage-picture.dir`: `the picture of the stage`, and which depth and palette a member gets with a picture
 
 `do-case.dir`: `case` statements and fields in strings for `do`
+
+`do-dots.dir`: dot syntax and assignments without `set` in strings for `do`
