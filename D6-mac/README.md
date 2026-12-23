@@ -20,3 +20,5 @@ Tests for Director 6 for Macintosh
 `picture-border.dir`: a bitmap loses the white border of a picture set by Lingo
 
 `loose-scripts.dir`: when score scripts run whose statements are not in a handler
+
+`loose-scripts-old.dir`: the same as loose-scripts.dir with Allow Outdated Lingo
