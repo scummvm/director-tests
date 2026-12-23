@@ -38,3 +38,5 @@ Tests for Director 8 for Macintosh
 `large-script.dir`: arguments and local variables of handlers after more than 64 KB of code in one script
 
 `image-shapes.dir`: `draw()`, `fill()` with shapes and borders, flood filling and `crop()` of images
+
+`stage-image.dir`: `(the stage).image`: reading, drawing into it, and what sprites and updates do to it
