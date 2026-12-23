@@ -22,3 +22,5 @@ Tests for Director 6
 `loose-scripts-old.dir`: the same as loose-scripts.dir with Allow Outdated Lingo
 
 `do-case.dir`: `case` statements and fields in strings for `do`
+
+`duplicate-empty.dir`: `duplicate` with an empty place of the cast as the source

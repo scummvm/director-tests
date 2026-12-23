@@ -52,3 +52,5 @@ Tests for Director 8 for Macintosh
 `do-dots.dir`: dot syntax and assignments without `set` in strings for `do`
 
 `list-order.dir`: order of lists and mixed types in comparisons, sorting, `max` and `min`
+
+`duplicate-empty.dir`: `duplicate` with an empty place of the cast as the source
