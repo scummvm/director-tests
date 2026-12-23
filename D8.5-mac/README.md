@@ -16,3 +16,5 @@ Tests for Director 8.5 for Macintosh
 `list-index.dir`: `getAt` and `setAt` of property lists with a property instead of a number
 
 `put-variable.dir`: `put` and `delete` with local variables and arguments, and their chunks
+
+`list-count.dir`: the `count` property of lists and property lists
