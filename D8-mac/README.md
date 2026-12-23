@@ -14,3 +14,5 @@ Tests for Director 8 for Macintosh
 `text-chunks.dir`: chunks with dot syntax, such as `v.word[2]`, of strings, fields and text cast members
 
 `list-index.dir`: `getAt` and `setAt` of property lists with a property instead of a number
+
+`put-variable.dir`: `put` and `delete` with local variables and arguments, and their chunks

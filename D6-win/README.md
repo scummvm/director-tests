@@ -10,3 +10,5 @@ Tests for Director 6
 `send-sprite-fallback.dir`: which scripts get a message of `sendSprite` or `sendAllSprites` that the sprite does not handle
 
 `put-after-member.dir`: whether `put ... after` and `put ... before` a variable with a cast member change the variable or the member
+
+`put-variable.dir`: `put` and `delete` with local variables and arguments, and their chunks
