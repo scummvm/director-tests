@@ -44,3 +44,5 @@ Tests for Director 8.5 for Macintosh
 `image-masks.dir`: `createMask()`, `createMatte()` and `trimWhiteSpace()` of images
 
 `duplicate-member.dir`: `duplicate()` of cast members as a function, method and command
+
+`stage-picture.dir`: `the picture of the stage`, and which depth and palette a member gets with a picture

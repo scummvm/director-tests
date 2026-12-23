@@ -34,3 +34,5 @@ Tests for Director 7 for Macintosh
 `large-script.dir`: arguments and local variables of handlers after more than 64 KB of code in one script
 
 `duplicate-member.dir`: `duplicate()` of cast members as a function, method and command
+
+`stage-picture.dir`: `the picture of the stage`, and which depth and palette a member gets with a picture
