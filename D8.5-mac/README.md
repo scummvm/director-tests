@@ -40,3 +40,5 @@ Tests for Director 8.5 for Macintosh
 `image-shapes.dir`: `draw()`, `fill()` with shapes and borders, flood filling and `crop()` of images
 
 `stage-image.dir`: `(the stage).image`: reading, drawing into it, and what sprites and updates do to it
+
+`image-masks.dir`: `createMask()`, `createMatte()` and `trimWhiteSpace()` of images
