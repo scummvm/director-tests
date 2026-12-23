@@ -34,3 +34,5 @@ Tests for Director 8.5 for Macintosh
 `image-of-member.dir`: `new(#bitmap)`, setting and changing the image of a member
 
 `copy-pixels.dir`: `copyPixels()` between images: inks, blend, colors, mask, quads, depths
+
+`large-script.dir`: arguments and local variables of handlers after more than 64 KB of code in one script

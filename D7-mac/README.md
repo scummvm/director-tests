@@ -30,3 +30,5 @@ Tests for Director 7 for Macintosh
 `loose-scripts.dir`: when score scripts run whose statements are not in a handler
 
 `loose-scripts-old.dir`: the same as loose-scripts.dir with Allow Outdated Lingo
+
+`large-script.dir`: arguments and local variables of handlers after more than 64 KB of code in one script
