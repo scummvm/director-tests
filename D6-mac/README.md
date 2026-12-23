@@ -12,3 +12,5 @@ Tests for Director 6 for Macintosh
 `put-after-member.dir`: whether `put ... after` and `put ... before` a variable with a cast member change the variable or the member
 
 `put-variable.dir`: `put` and `delete` with local variables and arguments, and their chunks
+
+`sprite-member-color.dir`: the colors and the type of a sprite in an empty channel once Lingo gives it a member

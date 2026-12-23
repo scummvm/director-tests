@@ -20,3 +20,5 @@ Tests for Director 8.5 for Macintosh
 `list-count.dir`: the `count` property of lists and property lists
 
 `nested-lists.dir`: lists which are properties of lists and of script instances, with indexes and `count`
+
+`sprite-member-color.dir`: the colors and the type of a sprite in an empty channel once Lingo gives it a member
