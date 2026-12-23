@@ -30,3 +30,5 @@ sprite-properties-without-puppet: used for testing all the sprite properties and
 
 foreColor_blackrect_test: used to verify the default foreGround colors of sprite.
 
+
+`picture-border.dir`: a bitmap loses the white border of a picture set by Lingo

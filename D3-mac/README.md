@@ -31,3 +31,5 @@ castNum-puppets-setloc-moveable-d3: play with buttons and see the stats for conf
 1bpp-inktest-2: various ink types in 1bpp
 
 puppet-color.bin: the colors of sprites in empty channels before and after puppetSprite
+
+`picture-border.dir`: a bitmap loses the white border of a picture set by Lingo

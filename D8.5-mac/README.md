@@ -24,3 +24,5 @@ Tests for Director 8.5 for Macintosh
 `sprite-member-color.dir`: the colors and the type of a sprite in an empty channel once Lingo gives it a member
 
 `unpuppeted-sprite.dir`: when a sprite made by Lingo without `puppetSprite` is gone again
+
+`picture-border.dir`: a bitmap loses the white border of a picture set by Lingo
