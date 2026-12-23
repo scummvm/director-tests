@@ -32,3 +32,5 @@ Tests for Director 6 for Macintosh
 `point-fractions.dir`: points and rects with fractions, `offset`, `inflate` and `map`
 
 `field-box.dir`: text styles, box properties and `hilite` of fields and of parts of their text
+
+`moveable-loc.dir`: positions of a moveable sprite which the score or Lingo also moves
