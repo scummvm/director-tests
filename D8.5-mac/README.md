@@ -32,3 +32,5 @@ Tests for Director 8.5 for Macintosh
 `loose-scripts-old.dir`: the same as loose-scripts.dir with Allow Outdated Lingo
 
 `image-of-member.dir`: `new(#bitmap)`, setting and changing the image of a member
+
+`copy-pixels.dir`: `copyPixels()` between images: inks, blend, colors, mask, quads, depths
