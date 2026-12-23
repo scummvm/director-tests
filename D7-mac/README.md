@@ -54,3 +54,5 @@ Tests for Director 7 for Macintosh
 `moveable-loc.dir`: positions of a moveable sprite which the score or Lingo also moves
 
 `scroll-field.dir`: `scrollTop`, `scrollByLine` and `scrollByPage` of fields
+
+`shape-patterns.dir`: where patterns and tiles of shapes start, and the pixels of ovals
