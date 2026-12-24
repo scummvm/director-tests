@@ -72,3 +72,5 @@ Tests for Director 7 for Macintosh
 `word-order.dir`: order of words with hyphens, apostrophes and upper case letters
 
 `sprite-rect.dir`: when `the rect`, `left`, `width` and `loc` of a sprite, `intersects` and `within` see a new place
+
+`sprite-rect-events.dir`: `the left` and `the locH` of a sprite in the events of a new frame

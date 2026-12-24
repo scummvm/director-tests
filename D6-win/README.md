@@ -42,3 +42,5 @@ Tests for Director 6
 `field-positions.dir`: `charPosToLoc`, `locToCharPos`, `linePosToLocV` and `locVToLinePos` of a field with several alignments, margins and styles
 
 `score-recording.dir`: `beginRecording`, `updateFrame`, `insertFrame`, `deleteFrame`, `clearFrame` and `endRecording`, `go` behind the end
+
+`sprite-rect-events.dir`: `the left` and `the locH` of a sprite in the events of a new frame
