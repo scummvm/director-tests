@@ -36,3 +36,5 @@ Tests for Director 6
 `scroll-field.dir`: `scrollTop`, `scrollByLine` and `scrollByPage` of fields
 
 `number-formats.dir`: floats as text with several values of `the floatPrecision`, `exp`, `integer` and `findPosNear`
+
+`text-order.dir`: order and equality of strings with case and accents, and both tables of all characters
