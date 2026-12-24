@@ -74,3 +74,5 @@ Tests for Director 7 for Macintosh
 `sprite-rect.dir`: when `the rect`, `left`, `width` and `loc` of a sprite, `intersects` and `within` see a new place
 
 `sprite-rect-events.dir`: `the left` and `the locH` of a sprite in the events of a new frame
+
+`sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite

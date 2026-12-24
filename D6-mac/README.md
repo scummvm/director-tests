@@ -46,3 +46,5 @@ Tests for Director 6 for Macintosh
 `score-recording.dir`: `beginRecording`, `updateFrame`, `insertFrame`, `deleteFrame`, `clearFrame` and `endRecording`, `go` behind the end
 
 `sprite-rect-events.dir`: `the left` and `the locH` of a sprite in the events of a new frame
+
+`sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite

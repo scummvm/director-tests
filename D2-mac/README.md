@@ -3,3 +3,5 @@ autohilite-matte-d2: non-matte sprite on the left, matte sprite on the right. no
 castNum-puppets-setloc-moveable-d2: play with buttons and see the stats for configuration.
 
 puppet-color.bin: the colors of sprites in empty channels before and after puppetSprite
+
+`sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite
