@@ -88,3 +88,5 @@ Tests for Director 8 for Macintosh
 `sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite
 
 `text-inks.dir`: background and letters of fields and buttons with all inks on a colored stage
+
+`stage-leftovers.dir`: what wipes pictures left on the stage by trails (transitions, `erase member`)
