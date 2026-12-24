@@ -76,3 +76,5 @@ Tests for Director 8 for Macintosh
 `field-positions.dir`: `charPosToLoc`, `locToCharPos`, `linePosToLocV` and `locVToLinePos` of a field with several alignments, margins and styles
 
 `score-recording.dir`: `beginRecording`, `updateFrame`, `insertFrame`, `deleteFrame`, `clearFrame` and `endRecording`, `go` behind the end
+
+`key-pressed.dir`: `keyPressed` with key codes and characters, press keys while it plays (8 seconds)
