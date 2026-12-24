@@ -68,3 +68,5 @@ Tests for Director 8 for Macintosh
 `shape-patterns.dir`: where patterns and tiles of shapes start, and the pixels of ovals
 
 `shape-blend.dir`: shapes with a blend and different inks, with and without the ink limitations of D6
+
+`number-formats.dir`: floats as text with several values of `the floatPrecision`, `exp`, `integer` and `findPosNear`

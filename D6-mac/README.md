@@ -36,3 +36,5 @@ Tests for Director 6 for Macintosh
 `moveable-loc.dir`: positions of a moveable sprite which the score or Lingo also moves
 
 `scroll-field.dir`: `scrollTop`, `scrollByLine` and `scrollByPage` of fields
+
+`number-formats.dir`: floats as text with several values of `the floatPrecision`, `exp`, `integer` and `findPosNear`
