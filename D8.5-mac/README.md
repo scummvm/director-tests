@@ -80,3 +80,5 @@ Tests for Director 8.5 for Macintosh
 `key-pressed.dir`: `keyPressed` with key codes and characters, press keys while it plays (8 seconds)
 
 `word-order.dir`: order of words with hyphens, apostrophes and upper case letters
+
+`sprite-rect.dir`: when `the rect`, `left`, `width` and `loc` of a sprite, `intersects` and `within` see a new place
