@@ -80,3 +80,5 @@ Tests for Director 7 for Macintosh
 `text-inks.dir`: background and letters of fields and buttons with all inks on a colored stage
 
 `stage-leftovers.dir`: what wipes pictures left on the stage by trails (transitions, `erase member`)
+
+`sprite-sizes.dir`: place of stretched bitmaps with a registration point, drawn and set size of fields and buttons
