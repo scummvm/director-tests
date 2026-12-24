@@ -86,3 +86,5 @@ Tests for Director 8.5 for Macintosh
 `sprite-rect-events.dir`: `the left` and `the locH` of a sprite in the events of a new frame
 
 `sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite
+
+`text-inks.dir`: background and letters of fields and buttons with all inks on a colored stage
