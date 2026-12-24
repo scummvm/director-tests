@@ -66,3 +66,5 @@ Tests for Director 8.5 for Macintosh
 `scroll-field.dir`: `scrollTop`, `scrollByLine` and `scrollByPage` of fields
 
 `shape-patterns.dir`: where patterns and tiles of shapes start, and the pixels of ovals
+
+`shape-blend.dir`: shapes with a blend and different inks, with and without the ink limitations of D6
