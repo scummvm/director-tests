@@ -27,6 +27,10 @@ FileIO and run it with `do`. It writes the table straight to a text file:
 D8-win-equalitytable.txt was generated this way in Director 8.0 (English)
 and is byte-identical to the D6 and D7 tables.
 
+D11-win-equalitytable.txt was generated in Director 11.5, 11.0 and 12.0 give the same.
+Strings are Unicode there, so the table has the characters 0 to 383. Director 9.0
+and 10.1 still give the table of D8.
+
 ## ScummVM side of things
 
 The tables can be read and outputted with the corresponding python files.
