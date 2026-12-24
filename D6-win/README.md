@@ -40,3 +40,5 @@ Tests for Director 6
 `text-order.dir`: order and equality of strings with case and accents, and both tables of all characters
 
 `field-positions.dir`: `charPosToLoc`, `locToCharPos`, `linePosToLocV` and `locVToLinePos` of a field with several alignments, margins and styles
+
+`score-recording.dir`: `beginRecording`, `updateFrame`, `insertFrame`, `deleteFrame`, `clearFrame` and `endRecording`, `go` behind the end
