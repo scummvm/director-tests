@@ -68,3 +68,5 @@ Tests for Director 7 for Macintosh
 `score-recording.dir`: `beginRecording`, `updateFrame`, `insertFrame`, `deleteFrame`, `clearFrame` and `endRecording`, `go` behind the end
 
 `key-pressed.dir`: `keyPressed` with key codes and characters, press keys while it plays (8 seconds)
+
+`word-order.dir`: order of words with hyphens, apostrophes and upper case letters
