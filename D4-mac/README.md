@@ -38,3 +38,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `puppet-release.dir`: the members of sprites after puppetSprite n, 0, when the movie plays on, goes on and repeats a frame
 
 `update-looks.dir`: colors and inks of sprites on the stage, shown by `updateStage`
+
+`trails-switch.dir`: trails switched on and off for sprites which are already on the stage

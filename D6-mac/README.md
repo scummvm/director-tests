@@ -52,3 +52,5 @@ Tests for Director 6 for Macintosh
 `puppet-release.dir`: the members of sprites after puppetSprite n, 0, when the movie plays on, goes on and repeats a frame
 
 `update-looks.dir`: colors and inks of sprites on the stage, shown by `updateStage`
+
+`trails-switch.dir`: trails switched on and off for sprites which are already on the stage
