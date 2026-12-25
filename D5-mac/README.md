@@ -19,3 +19,5 @@
 `tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames
 
 `stretched-loop.dir`: A film loop of stretched bitmaps, in its own size and stretched
+
+`start-movie.dir`: startMovie waits 2 seconds, the first frame is on the stage already

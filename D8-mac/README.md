@@ -122,3 +122,5 @@ Tests for Director 8 for Macintosh
 `turned-loop.dir`: A film loop of rotated and skewed bitmaps, stretched and rotated itself
 
 `stretched-loop.dir`: A film loop of stretched bitmaps, in its own size and stretched
+
+`start-movie.dir`: order of the events when a movie starts, and that startMovie runs with the first frame on the stage

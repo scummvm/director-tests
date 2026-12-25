@@ -1,0 +1,1 @@
+-- "prepareMovie: beginSprite1: prepareFrame1: startMovie: enterFrame1: exitFrame1: beginSprite2: prepareFrame2: enterFrame2: exitFrame2: beginSprite3: prepareFrame3: enterFrame3: "

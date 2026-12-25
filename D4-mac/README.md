@@ -48,3 +48,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values
 
 `tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames
+
+`start-movie.dir`: startMovie waits 2 seconds, the first frame is on the stage already

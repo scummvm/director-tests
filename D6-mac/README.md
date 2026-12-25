@@ -78,3 +78,5 @@ Tests for Director 6 for Macintosh
 `palette-inks.dir`: Arithmetic inks at 8 bits with the palette Pastels, over changing backgrounds
 
 `stretched-loop.dir`: A film loop of stretched bitmaps, in its own size and stretched
+
+`start-movie.dir`: order of the events when a movie starts, and that startMovie runs with the first frame on the stage
