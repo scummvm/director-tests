@@ -22,6 +22,8 @@ gosub-return: the first bar calls a page which ends with RETURN+1, the second on
 
 invert-style-0, invert-style-1, invert-style-2: two buttons with INVERTSTYLE 0, 1 and 2, pressed on one and released on the same, the other or beside them. The length of the bar is the button which was run.
 
+later-words: words which only the player of "The Macintosh IIcx at Work" has: POSITION, &ENVIRONS, &VIDEO, SPRITETHICK and the arrows. The results are shown in text fields, &ENVIRONS and &VIDEO depend on the machine.
+
 practice-window: the window of WINDOWSTYLE and DISPLAY CAST. Scroll, move, resize and close it within 12 seconds, then a dialog and a window which jumps back when it is moved.
 
 selcast: DIALOGSTYLE marks the word "there". The bar in the middle shows that SELCAST finds it, a second one below would be a failure.
