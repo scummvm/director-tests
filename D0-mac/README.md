@@ -16,6 +16,8 @@ dissolve: DISSOLVE of single sprites and of the Stage with RANDOM, PATTERN, a ra
 
 expression-words: POSITION, SCREENT/L/B/R, SOUND, COLORMODE, MACTYPE, HEAPSIZE, SPRITETHICK and SPRITEINK in expressions, the results are shown in text fields. HEAPSIZE depends on the machine.
 
+fade-action: FADE with RATE, COLOR and RANGE, the Stage goes to a color and comes back. Only the player of "The Macintosh IIcx at Work" knows them.
+
 gosub-return: the first bar calls a page which ends with RETURN+1, the second one plays to the end of the movie. Both go on in the next frame, and from there RETURN goes to the start.
 
 practice-window: the window of WINDOWSTYLE and DISPLAY CAST. Scroll, move, resize and close it within 12 seconds, then a dialog and a window which jumps back when it is moved.
