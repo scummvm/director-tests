@@ -12,6 +12,8 @@ delay-jump: a click on the bar ends the DELAY of a minute, the next one lasts 3 
 
 drag: drag the small square on the large one, a circle appears.
 
+dissolve: DISSOLVE of single sprites and of the Stage with RANDOM, PATTERN, a rate and a percentage. Only the player of "The Macintosh IIcx at Work" knows it.
+
 gosub-return: the first bar calls a page which ends with RETURN+1, the second one plays to the end of the movie. Both go on in the next frame, and from there RETURN goes to the start.
 
 practice-window: the window of WINDOWSTYLE and DISPLAY CAST. Scroll, move, resize and close it within 12 seconds, then a dialog and a window which jumps back when it is moved.
