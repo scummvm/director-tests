@@ -11,3 +11,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `update-looks.bin`: colors and inks of sprites on the stage, shown by `updateStage`
 
 `change-area.bin`: a picture left on the stage and transitions of the changing area
+
+`put-cast.bin`: `put x into cast n` sets the text of the member
