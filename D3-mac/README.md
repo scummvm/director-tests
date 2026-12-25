@@ -43,3 +43,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `update-looks.bin`: colors and inks of sprites on the stage, shown by `updateStage`
 
 `trails-switch.bin`: trails switched on and off for sprites which are already on the stage
+
+`change-area.bin`: a picture left on the stage and transitions of the changing area

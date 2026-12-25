@@ -88,3 +88,5 @@ Tests for Director 7 for Macintosh
 `update-looks.dir`: colors and inks of sprites on the stage, shown by `updateStage`
 
 `trails-switch.dir`: trails switched on and off for sprites which are already on the stage
+
+`change-area.dir`: a picture left on the stage and transitions of the changing area
