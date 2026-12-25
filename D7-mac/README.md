@@ -102,3 +102,5 @@ Tests for Director 7 for Macintosh
 `deep-masks.dir`: Ink mask with masks of 1 to 32 bits
 
 `deep-masks-free.dir`: Ink mask with masks of 1 to 32 bits, without the ink limitations
+
+`stretch-back.dir`: The set size of a sprite comes back when its stretch is switched on again

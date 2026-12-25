@@ -64,3 +64,5 @@ Tests for Director 6 for Macintosh
 `stretch-flag.dir`: Setting the size of a sprite switches the stretch of sprite on
 
 `field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage
+
+`stretch-back.dir`: The set size of a sprite comes back when its stretch is switched on again

@@ -102,3 +102,5 @@ Tests for Director 8 for Macintosh
 `field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage
 
 `deep-masks.dir`: Ink mask with masks of 1 to 32 bits
+
+`stretch-back.dir`: The set size of a sprite comes back when its stretch is switched on again
