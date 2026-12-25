@@ -96,3 +96,5 @@ Tests for Director 8.5 for Macintosh
 `bitmap-blend.dir`: 1-bit and 8-bit pictures with a blend and all inks, not stretched and stretched, with and without the ink limitations of D6
 
 `bitmap-colors.dir`: foreColor and backColor of 1-bit and 8-bit pictures with all inks, without and with a blend
+
+`stretch-flag.dir`: Setting the size of a sprite switches the stretch of sprite on
