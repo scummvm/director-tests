@@ -1,0 +1,5 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): mouse event handlers fire for a button (T_EVNT02.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] button down"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] button up"
+-- "1900-00-00T00:00:00 - UTEndTest(): mouse event handlers fire for a button"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"

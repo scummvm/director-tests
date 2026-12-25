@@ -1,0 +1,5 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): check if primary mouseDown script can eat events (T_EVNT11.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseDown - primary"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseUp - primary"
+-- "1900-00-00T00:00:00 - UTEndTest(): check if primary mouseDown script can eat events"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"

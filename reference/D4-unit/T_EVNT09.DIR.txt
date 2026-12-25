@@ -1,0 +1,6 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): check the clickLoc has current data (T_EVNT09.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseDown script"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] x pos of cursor"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] y pos of cursor"
+-- "1900-00-00T00:00:00 - UTEndTest(): check the clickLoc has current data"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"

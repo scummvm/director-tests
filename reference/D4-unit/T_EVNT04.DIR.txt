@@ -1,0 +1,7 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): test that mouseUp is not processed if sprite disappears during mouseDown (T_EVNT04.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] (sprite gone) mouseDown activated"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] (sprite gone) mouseUp not activated"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] (sprite here) mouseDown activated"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] (sprite here) mouseUp activated"
+-- "1900-00-00T00:00:00 - UTEndTest(): test that mouseUp is not processed if sprite disappears during mouseDown"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"

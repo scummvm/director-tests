@@ -1,0 +1,1 @@
+-- "1: empty script end 2: empty end 3: script copy end 4: empty empty script end 5: empty -1 script end 6: script script end 7: "

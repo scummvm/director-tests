@@ -1,0 +1,7 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): mouseUp original cast script still called even if sprite changes (T_EVNT08.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseDown - cast script 2 pre"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] enterFrame"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseDown - cast script 2 post"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseUp - cast script 2"
+-- "1900-00-00T00:00:00 - UTEndTest(): mouseUp original cast script still called even if sprite changes"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"

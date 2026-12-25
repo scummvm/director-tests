@@ -1,0 +1,5 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): mouseUp dispached to sprite under mouse on release (T_EVNT21.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseDown - sprite 1"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseUp - sprite 2"
+-- "1900-00-00T00:00:00 - UTEndTest(): mouseUp dispached to sprite under mouse on release"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"

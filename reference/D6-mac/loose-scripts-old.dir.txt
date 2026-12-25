@@ -1,0 +1,1 @@
+-- "1: end frame 2: end frame 3: loose1 up1 end frame 4: movieDown end frame 5: loose1 mixed1 end frame 6: 7: up2 end end up2 end frame 8: mixed2 end frame 9: loose1 up1 up2 end frame 10: movieDown end frame 11: 11: 0,0,0 end frame 12: 12: 0,0,0 end frame 13: end frame 14: "

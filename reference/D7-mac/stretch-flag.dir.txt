@@ -1,0 +1,8 @@
+-- "start 59 0"
+-- "same width 59 1"
+-- "width 80 80 1"
+-- "other member 80 1"
+-- "height 59 1"
+-- "rect 70 1"
+-- "only member 59 0"
+-- "only stretch 59 1"

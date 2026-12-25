@@ -1,0 +1,7 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): test cross-movie play state resume (T_PLAY01.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] fileA startMovie 1"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] fileA exitFrame 1"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] fileA exitFrame 2 pre (before play)"
+-- "1900-00-00T00:00:00 - BUILDBOT: UTEndTest(): expected 9 asserts, not 3"
+-- "1900-00-00T00:00:00 - UTEndTest(): test cross-movie play state resume"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"

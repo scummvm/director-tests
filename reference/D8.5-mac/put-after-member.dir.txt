@@ -1,0 +1,1 @@
+-- "1: oneA [(member 9 of castLib 1)] end 2: Bone [(member 9 of castLib 1)] end 3: one [C] end 4: EoneD [(member 9 of castLib 1)] end 5: oneA [(member 10 of castLib 1)] end 6: Bone [(member 10 of castLib 1)] end 7: one [C] end 8: EoneD [(member 10 of castLib 1)] end 9: 5A end 10: 1 EoneD end 11: "

@@ -1,0 +1,6 @@
+-- "1900-00-00T00:00:00 - UTBeginTest(): mouseUp cast member script survives context freeze (T_EVNT06.DIR)"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseDown - sprite script"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseDown - frame 3 script"
+-- "1900-00-00T00:00:00 - UTAssertEqual(): [PASS] mouseUp - cast script called"
+-- "1900-00-00T00:00:00 - UTEndTest(): mouseUp cast member script survives context freeze"
+-- "1900-00-00T00:00:00 - UTNextTest(): Pausing movie"
