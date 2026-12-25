@@ -50,3 +50,5 @@ Tests for Director 6 for Macintosh
 `sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite
 
 `puppet-release.dir`: the members of sprites after puppetSprite n, 0, when the movie plays on, goes on and repeats a frame
+
+`update-looks.dir`: colors and inks of sprites on the stage, shown by `updateStage`

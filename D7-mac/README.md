@@ -84,3 +84,5 @@ Tests for Director 7 for Macintosh
 `sprite-sizes.dir`: place of stretched bitmaps with a registration point, drawn and set size of fields and buttons
 
 `puppet-release.dir`: the members of sprites after puppetSprite n, 0, when the movie plays on, goes on and repeats a frame
+
+`update-looks.dir`: colors and inks of sprites on the stage, shown by `updateStage`
