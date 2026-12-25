@@ -120,3 +120,5 @@ Tests for Director 8 for Macintosh
 `turned-clicks.dir`: Which places of rotated, skewed, perspective and folded bitmaps take a click
 
 `turned-loop.dir`: A film loop of rotated and skewed bitmaps, stretched and rotated itself
+
+`stretched-loop.dir`: A film loop of stretched bitmaps, in its own size and stretched
