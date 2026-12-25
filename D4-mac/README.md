@@ -44,3 +44,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `change-area.dir`: a picture left on the stage and transitions of the changing area
 
 `field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage
+
+`tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values

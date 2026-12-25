@@ -49,3 +49,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `put-cast.bin`: `put x into cast n` sets the text of the member
 
 `field-redraw.bin`: What a script changes in a field shows at once, moved sprites wait for updateStage
+
+`tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values

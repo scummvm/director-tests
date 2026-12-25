@@ -108,3 +108,5 @@ Tests for Director 8 for Macintosh
 `click-place.dir`: A sprite moved by a script is clicked at its old place until the stage is updated
 
 `idle-move.dir`: Writing to a field does not draw the other sprites which were moved before
+
+`tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values

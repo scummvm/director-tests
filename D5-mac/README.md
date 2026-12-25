@@ -13,3 +13,5 @@
 `field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage
 
 `idle-move.dir`: Writing to a field does not draw the other sprites which were moved before
+
+`tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values
