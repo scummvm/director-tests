@@ -118,3 +118,5 @@ Tests for Director 8.5 for Macintosh
 `tint-inks.dir`: Inks lighten and darken for bitmaps, a field and a shape: plain, blended and stretched
 
 `turned.dir`: rotated, skewed and flipped bitmaps and the `quad` of sprites with four inks, then the values after setting each property
+
+`turned-clicks.dir`: Which places of rotated, skewed, perspective and folded bitmaps take a click
