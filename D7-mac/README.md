@@ -114,3 +114,5 @@ Tests for Director 7 for Macintosh
 `tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames
 
 `palette-inks.dir`: Arithmetic inks at 8 bits with the palette Pastels, over changing backgrounds
+
+`tint-inks.dir`: Inks lighten and darken for bitmaps, a field and a shape: plain, blended and stretched
