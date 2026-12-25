@@ -16,8 +16,8 @@ Director engine.
 
   A playback which never ends in movies with `repeat while the ticks < t` means that the event recorder
   is too old ("RECORDER: Do not hang in loops which wait for the time").
-  The references belong to a version with the commit "DIRECTOR: Draw round rectangles on the Mac with the
-  right corners" or later. An older one fails in some tests.
+  The references belong to a version with the commit "DIRECTOR: Add the actions of later VideoWorks
+  players" or later. An older one fails in some tests.
 - Its source code: the tests use `devtools/event_recorder_tool.py` and `dists/engine-data` (fonts).
 
 ## Running
