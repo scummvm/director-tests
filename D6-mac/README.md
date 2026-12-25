@@ -66,3 +66,5 @@ Tests for Director 6 for Macintosh
 `field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage
 
 `stretch-back.dir`: The set size of a sprite comes back when its stretch is switched on again
+
+`click-place.dir`: A sprite moved by a script is clicked at its old place until the stage is updated

@@ -104,3 +104,5 @@ Tests for Director 8.5 for Macintosh
 `deep-masks.dir`: Ink mask with masks of 1 to 32 bits
 
 `stretch-back.dir`: The set size of a sprite comes back when its stretch is switched on again
+
+`click-place.dir`: A sprite moved by a script is clicked at its old place until the stage is updated
