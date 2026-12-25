@@ -130,3 +130,5 @@ Tests for Director 8.5 for Macintosh
 `start-movie-jump.dir`: the same with `go to frame 3` in startMovie
 
 `start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
+
+`window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
