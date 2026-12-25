@@ -17,3 +17,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `field-redraw.bin`: What a script changes in a field shows at once, moved sprites wait for updateStage
 
 `tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values
+
+`overview/Overview`: an overview document. It shows a movie (`Stage`), another one with a wipe (`Clip`), a bullet chart and the accelerator file `Bars`. Director 1 plays it too, but not the accelerator file.
