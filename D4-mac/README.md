@@ -42,3 +42,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `trails-switch.dir`: trails switched on and off for sprites which are already on the stage
 
 `change-area.dir`: a picture left on the stage and transitions of the changing area
+
+`field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage

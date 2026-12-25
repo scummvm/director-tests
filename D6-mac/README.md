@@ -62,3 +62,5 @@ Tests for Director 6 for Macintosh
 `bitmap-colors.dir`: foreColor and backColor of 1-bit and 8-bit pictures with all inks, without and with a blend
 
 `stretch-flag.dir`: Setting the size of a sprite switches the stretch of sprite on
+
+`field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage

@@ -13,3 +13,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `change-area.bin`: a picture left on the stage and transitions of the changing area
 
 `put-cast.bin`: `put x into cast n` sets the text of the member
+
+`field-redraw.bin`: What a script changes in a field shows at once, moved sprites wait for updateStage
