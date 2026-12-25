@@ -5,3 +5,5 @@ castNum-puppets-setloc-moveable-d2: play with buttons and see the stats for conf
 puppet-color.bin: the colors of sprites in empty channels before and after puppetSprite
 
 `sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite
+
+`puppet-release.bin`: the members of sprites after puppetSprite n, 0, when the movie plays on, goes on and repeats a frame

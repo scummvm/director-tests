@@ -82,3 +82,5 @@ Tests for Director 7 for Macintosh
 `stage-leftovers.dir`: what wipes pictures left on the stage by trails (transitions, `erase member`)
 
 `sprite-sizes.dir`: place of stretched bitmaps with a registration point, drawn and set size of fields and buttons
+
+`puppet-release.dir`: the members of sprites after puppetSprite n, 0, when the movie plays on, goes on and repeats a frame
