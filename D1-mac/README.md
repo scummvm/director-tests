@@ -4,4 +4,6 @@ mask-ink: ink mask with equal, moved, smaller and larger masks and without one, 
 
 registration: a black square whose registration point is not in the middle, in 20 sizes. The place of the scaled point is rounded.
 
+shape-sizes: rectangle, round rectangle and oval, only their size changes from frame to frame. Below the same with a pattern and a border. The interior of a round rectangle has smaller corners (16) than the border (24).
+
 stretched-bitmaps: random pictures with 1 and 8 bits, reduced and enlarged to many sizes.
