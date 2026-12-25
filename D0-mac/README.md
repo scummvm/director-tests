@@ -39,3 +39,5 @@ text-field-frame: the active text field has a frame until its sprite goes, DIALO
 text-inks: texts with the inks 0, 1, 2, 3, 8, 12 and 14 on a green bar, all are copied with a white background.
 
 variables: SET, SAVEVARS and LOADVARS. Bars and circle as in action-forms.
+
+wipe-blinds: BLINDS BANDS 4, WIPE RIGHT RATE 1, BLINDS HORIZONTAL and WIPE DOWN. Only the player of "The Macintosh IIcx at Work" knows them.
