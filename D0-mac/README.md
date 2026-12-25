@@ -12,6 +12,8 @@ sprite-actor: SPRITEACTOR makes a round rectangle and an oval of the second and 
 
 text-field: type x, the marked rest of the text is replaced and both texts are the same.
 
+text-field-frame: the active text field has a frame until its sprite goes, DIALOGSTYLE turns off the frame and the keys. The bars count the steps. Type x in each of them: not in step 5.
+
 text-inks: texts with the inks 0, 1, 2, 3, 8, 12 and 14 on a green bar, all are copied with a white background.
 
 variables: SET, SAVEVARS and LOADVARS. Bars and circle as in action-forms.
