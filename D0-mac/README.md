@@ -20,6 +20,8 @@ fade-action: FADE with RATE, COLOR and RANGE, the Stage goes to a color and come
 
 gosub-return: the first bar calls a page which ends with RETURN+1, the second one plays to the end of the movie. Both go on in the next frame, and from there RETURN goes to the start.
 
+invert-style-0, invert-style-1, invert-style-2: two buttons with INVERTSTYLE 0, 1 and 2, pressed on one and released on the same, the other or beside them. The length of the bar is the button which was run.
+
 practice-window: the window of WINDOWSTYLE and DISPLAY CAST. Scroll, move, resize and close it within 12 seconds, then a dialog and a window which jumps back when it is moved.
 
 selcast: DIALOGSTYLE marks the word "there". The bar in the middle shows that SELCAST finds it, a second one below would be a failure.
