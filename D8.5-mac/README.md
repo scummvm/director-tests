@@ -94,3 +94,5 @@ Tests for Director 8.5 for Macintosh
 `sprite-sizes.dir`: place of stretched bitmaps with a registration point, drawn and set size of fields and buttons
 
 `bitmap-blend.dir`: 1-bit and 8-bit pictures with a blend and all inks, not stretched and stretched, with and without the ink limitations of D6
+
+`bitmap-colors.dir`: foreColor and backColor of 1-bit and 8-bit pictures with all inks, without and with a blend
