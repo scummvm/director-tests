@@ -120,3 +120,5 @@ Tests for Director 8.5 for Macintosh
 `turned.dir`: rotated, skewed and flipped bitmaps and the `quad` of sprites with four inks, then the values after setting each property
 
 `turned-clicks.dir`: Which places of rotated, skewed, perspective and folded bitmaps take a click
+
+`turned-loop.dir`: A film loop of rotated and skewed bitmaps, stretched and rotated itself
