@@ -57,3 +57,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames
 
 `start-movie.dir`: startMovie waits 2 seconds, the first frame is on the stage already
+
+`start-movie-again.dir`: goes to itself with `go to movie` and starts anew then

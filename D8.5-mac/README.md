@@ -128,3 +128,5 @@ Tests for Director 8.5 for Macintosh
 `start-movie.dir`: order of the events when a movie starts, and that startMovie runs with the first frame on the stage
 
 `start-movie-jump.dir`: the same with `go to frame 3` in startMovie
+
+`start-movie-again.dir`: goes to itself with `go to movie` and starts anew then

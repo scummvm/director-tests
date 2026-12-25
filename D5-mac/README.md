@@ -21,3 +21,5 @@
 `stretched-loop.dir`: A film loop of stretched bitmaps, in its own size and stretched
 
 `start-movie.dir`: startMovie waits 2 seconds, the first frame is on the stage already
+
+`start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
