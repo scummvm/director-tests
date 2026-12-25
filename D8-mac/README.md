@@ -106,3 +106,5 @@ Tests for Director 8 for Macintosh
 `stretch-back.dir`: The set size of a sprite comes back when its stretch is switched on again
 
 `click-place.dir`: A sprite moved by a script is clicked at its old place until the stage is updated
+
+`idle-move.dir`: Writing to a field does not draw the other sprites which were moved before
