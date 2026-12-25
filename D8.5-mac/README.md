@@ -92,3 +92,5 @@ Tests for Director 8.5 for Macintosh
 `stage-leftovers.dir`: what wipes pictures left on the stage by trails (transitions, `erase member`)
 
 `sprite-sizes.dir`: place of stretched bitmaps with a registration point, drawn and set size of fields and buttons
+
+`bitmap-blend.dir`: 1-bit and 8-bit pictures with a blend and all inks, not stretched and stretched, with and without the ink limitations of D6

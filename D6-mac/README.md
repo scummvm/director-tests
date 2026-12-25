@@ -56,3 +56,5 @@ Tests for Director 6 for Macintosh
 `trails-switch.dir`: trails switched on and off for sprites which are already on the stage
 
 `change-area.dir`: a picture left on the stage and transitions of the changing area
+
+`bitmap-blend.dir`: 1-bit and 8-bit pictures with a blend and all inks, not stretched and stretched, with and without the ink limitations of D6
