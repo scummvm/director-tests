@@ -124,3 +124,5 @@ Tests for Director 8 for Macintosh
 `stretched-loop.dir`: A film loop of stretched bitmaps, in its own size and stretched
 
 `start-movie.dir`: order of the events when a movie starts, and that startMovie runs with the first frame on the stage
+
+`start-movie-jump.dir`: the same with `go to frame 3` in startMovie
