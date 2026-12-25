@@ -6,6 +6,8 @@ actions-first-player: the action language of the oldest player ("INSTALLMENU:Mai
 
 check-set: buttons with a text and with a bitmap, ticked by SET CHECK. The ticks are a cross, then a filled square, bitmaps have none.
 
+color-actions: COLORCYCLE, COLRANGE, PALETTE and COLORSHIFT change 23 squares with the colors 16 to 38, a bar counts the steps. Only the player of "The Macintosh IIcx at Work" knows them.
+
 delay-jump: a click on the bar ends the DELAY of a minute, the next one lasts 3 seconds.
 
 drag: drag the small square on the large one, a circle appears.
