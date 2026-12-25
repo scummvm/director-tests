@@ -6,6 +6,8 @@ actions-first-player: the action language of the oldest player ("INSTALLMENU:Mai
 
 drag: drag the small square on the large one, a circle appears.
 
+selcast: DIALOGSTYLE marks the word "there". The bar in the middle shows that SELCAST finds it, a second one below would be a failure.
+
 text-field: type x, the marked rest of the text is replaced and both texts are the same.
 
 text-inks: texts with the inks 0, 1, 2, 3, 8, 12 and 14 on a green bar, all are copied with a white background.
