@@ -46,3 +46,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage
 
 `tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values
+
+`tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames

@@ -72,3 +72,5 @@ Tests for Director 6 for Macintosh
 `idle-move.dir`: Writing to a field does not draw the other sprites which were moved before
 
 `tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values
+
+`tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames
