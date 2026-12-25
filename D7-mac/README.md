@@ -98,3 +98,7 @@ Tests for Director 7 for Macintosh
 `stretch-flag.dir`: Setting the size of a sprite switches the stretch of sprite on
 
 `field-redraw.dir`: What a script changes in a field shows at once, moved sprites wait for updateStage
+
+`deep-masks.dir`: Ink mask with masks of 1 to 32 bits
+
+`deep-masks-free.dir`: Ink mask with masks of 1 to 32 bits, without the ink limitations
