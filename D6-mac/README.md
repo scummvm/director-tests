@@ -74,3 +74,5 @@ Tests for Director 6 for Macintosh
 `tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values
 
 `tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames
+
+`palette-inks.dir`: Arithmetic inks at 8 bits with the palette Pastels, over changing backgrounds
