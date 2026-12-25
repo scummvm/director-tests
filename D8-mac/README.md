@@ -114,3 +114,5 @@ Tests for Director 8 for Macintosh
 `tempo-long.dir`: Which tempos count when a jump skips them, in a score of 130 frames
 
 `tint-inks.dir`: Inks lighten and darken for bitmaps, a field and a shape: plain, blended and stretched
+
+`turned.dir`: rotated, skewed and flipped bitmaps and the `quad` of sprites with four inks, then the values after setting each property

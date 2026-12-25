@@ -116,3 +116,5 @@ Tests for Director 8.5 for Macintosh
 `palette-inks.dir`: Arithmetic inks at 8 bits with the palette Pastels, over changing backgrounds
 
 `tint-inks.dir`: Inks lighten and darken for bitmaps, a field and a shape: plain, blended and stretched
+
+`turned.dir`: rotated, skewed and flipped bitmaps and the `quad` of sprites with four inks, then the values after setting each property
