@@ -2,6 +2,8 @@ Movies of VideoWorks II, for its player "Tour Engine" (tested in 2.2B12). It ope
 
 action-forms: forms of the actions (GOTO3, )then, CONCAT). Every form that works adds a bar, a circle ends it, a bar at the bottom left is a failure.
 
+drag: drag the small square on the large one, a circle appears.
+
 text-field: type x, the marked rest of the text is replaced and both texts are the same.
 
 text-inks: texts with the inks 0, 1, 2, 3, 8, 12 and 14 on a green bar, all are copied with a white background.
