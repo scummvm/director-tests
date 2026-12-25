@@ -8,6 +8,8 @@ delay-jump: a click on the bar ends the DELAY of a minute, the next one lasts 3 
 
 drag: drag the small square on the large one, a circle appears.
 
+practice-window: the window of WINDOWSTYLE and DISPLAY CAST. Scroll, move, resize and close it within 12 seconds, then a dialog and a window which jumps back when it is moved.
+
 selcast: DIALOGSTYLE marks the word "there". The bar in the middle shows that SELCAST finds it, a second one below would be a failure.
 
 sprite-actor: SPRITEACTOR makes a round rectangle and an oval of the second and the third rectangle, SPRITEH moves them. A bar at the bottom ends it.
