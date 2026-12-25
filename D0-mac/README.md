@@ -18,6 +18,8 @@ selcast: DIALOGSTYLE marks the word "there". The bar in the middle shows that SE
 
 sprite-actor: SPRITEACTOR makes a round rectangle and an oval of the second and the third rectangle, SPRITEH moves them. A bar at the bottom ends it.
 
+tempo-action: a bar moves with 30 frames per second, slowly after TEMPO 2 and fast again after TEMPO 30. Both last until the next one.
+
 text-field: type x, the marked rest of the text is replaced and both texts are the same.
 
 text-field-frame: the active text field has a frame until its sprite goes, DIALOGSTYLE turns off the frame and the keys. The bars count the steps. Type x in each of them: not in step 5.
