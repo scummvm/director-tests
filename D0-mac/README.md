@@ -4,6 +4,8 @@ action-forms: forms of the actions (GOTO3, )then, CONCAT). Every form that works
 
 actions-first-player: the action language of the oldest player ("INSTALLMENU:Main", "IF SPRITE A INTERSECTS B", "Bar=19"). A circle: it works, a small bar at the bottom: not. The menu item Bar shows a long bar.
 
+check-set: buttons with a text and with a bitmap, ticked by SET CHECK. The ticks are a cross, then a filled square, bitmaps have none.
+
 delay-jump: a click on the bar ends the DELAY of a minute, the next one lasts 3 seconds.
 
 drag: drag the small square on the large one, a circle appears.
