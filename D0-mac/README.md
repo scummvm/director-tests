@@ -2,6 +2,8 @@ Movies of VideoWorks II, for its player "Tour Engine" (tested in 2.2B12). It ope
 
 action-forms: forms of the actions (GOTO3, )then, CONCAT). Every form that works adds a bar, a circle ends it, a bar at the bottom left is a failure.
 
+actions-first-player: the action language of the oldest player ("INSTALLMENU:Main", "IF SPRITE A INTERSECTS B", "Bar=19"). A circle: it works, a small bar at the bottom: not. The menu item Bar shows a long bar.
+
 drag: drag the small square on the large one, a circle appears.
 
 text-field: type x, the marked rest of the text is replaced and both texts are the same.
