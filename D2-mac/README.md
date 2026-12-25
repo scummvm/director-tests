@@ -2,6 +2,8 @@ autohilite-matte-d2: non-matte sprite on the left, matte sprite on the right. no
 
 castNum-puppets-setloc-moveable-d2: play with buttons and see the stats for configuration.
 
+`press-shapes`: which part of a pressed shape is inverted, and which script runs when the button is released on another sprite. The length of the bar is the number of the sprite whose script ran.
+
 puppet-color.bin: the colors of sprites in empty channels before and after puppetSprite
 
 `sprite-hit.dir`: whether `rollOver`, `constrainH`, `constrainV` and `the constraint` use the set or the drawn place of a sprite

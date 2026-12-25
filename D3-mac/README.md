@@ -1,5 +1,7 @@
 Transitions A-P: Demonstration of transitions. https://youtu.be/xr030e0eQhw
 
+`press-shapes`: which part of a pressed shape is inverted, and which script runs when the button is released on another sprite. The length of the bar is the number of the sprite whose script ran.
+
 Transitions S-Z: Demonstration of transitions. https://youtu.be/QPkFa0WkTbI
 
 qd-sq1-color1: color for QD squares
