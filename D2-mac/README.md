@@ -49,3 +49,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `more-styles`: the same with bold underlined, italic underlined, italic outlined and italic shadowed text.
 
 `immediate-buttons`: a check box, a radio button and a push button, all with `the immediate` on. The bars are right while the hilite of check box, radio button and push button is on. It changes when the button is pressed, the release does nothing, and a held button does not look pressed.
+
+`menus`: own menus with a command key, a disabled item, a line, a check mark and all styles. The length of the bar is the item whose script has run: 2 `About`, 3 `Plain`, 4 `Off` (disabled, never runs), 5 `Checked`, 6 `Bold`, 7 `Both`.
