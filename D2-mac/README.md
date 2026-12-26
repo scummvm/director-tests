@@ -21,3 +21,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `tempo.dir`: puppetTempo against the tempo channel: next frames, loops, jumps, delays and special values
 
 `overview/Overview`: an overview document. It shows a movie (`Stage`), another one with a wipe (`Clip`), a bullet chart and the accelerator file `Bars`. Director 1 plays it too, but not the accelerator file.
+
+line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two crossing lines with the ink Reverse. QuickDraw fills each row between two edges, this is not Bresenham's line.

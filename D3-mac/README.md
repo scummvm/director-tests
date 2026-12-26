@@ -59,3 +59,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `start-movie.dir`: startMovie waits 2 seconds, the first frame is on the stage already
 
 `start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
+
+`line-slopes`: slanted lines with pens of 1 to 4 pixels and five slopes, below two crossing lines with the ink Reverse. QuickDraw fills each row between two edges, this is not Bresenham's line.
