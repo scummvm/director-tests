@@ -134,3 +134,5 @@ Tests for Director 8 for Macintosh
 `timeouts.dir`: when timeout objects call their handler, and which events their targets get
 
 `loc-z.dir`: which sprite the locZ draws in front, when it takes effect and when it is reset
+
+`immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once

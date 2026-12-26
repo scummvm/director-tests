@@ -86,3 +86,5 @@ Tests for Director 6 for Macintosh
 `start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
 
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
+
+`immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once

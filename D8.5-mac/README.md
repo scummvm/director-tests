@@ -136,3 +136,5 @@ Tests for Director 8.5 for Macintosh
 `loc-z.dir`: which sprite the locZ draws in front, when it takes effect and when it is reset
 
 `alert-hook.dir`: what the alertHook gets for errors and alerts, and what happens after each of its answers
+
+`immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once

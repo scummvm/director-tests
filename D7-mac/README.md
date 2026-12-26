@@ -134,3 +134,5 @@ Tests for Director 7 for Macintosh
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
 
 `loc-z.dir`: which sprite the locZ draws in front, when it takes effect and when it is reset
+
+`immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once
