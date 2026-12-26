@@ -156,3 +156,5 @@ Tests for Director 7 for Macintosh
 `char-numbers.dir`: `numToChar` with numbers outside of 0 to 255, and which characters `symbol` keeps
 
 `new-types.dir`: a member of each type made by `new()`, its type and some defaults, limits of transitions, and the numbers for errors
+
+`font-map.dir`: which font, size and letters fields get from the cross-platform font map: several lines for a font, missing fonts, `Map None`, size maps, comments and wrong lines, and names set by Lingo
