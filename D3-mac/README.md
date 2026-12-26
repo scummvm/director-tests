@@ -75,3 +75,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `still-transition`: the same, but nothing changes when the transition starts. It covers the entire stage then, and the trail is wiped.
 
 `button-palette`: two buttons, one switches to the palette NTSC, the other to Metallic. NTSC has a second black before the last colour, which is another colour in Metallic: the text of the clicked button stays black. Needs a monitor with 256 colours.
+
+`checkbox-access`: the first bar is the part, `the checkBoxAccess` 0, 1 and 2. The other bars are right while the hilite of check box, radio button and push button is on. Click each button twice, then the gray field for the next part: 0 flips the hilite, 1 only switches it on, 2 changes nothing.
