@@ -33,3 +33,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `play-accel/Options`: `playAccel` with the accelerator movie `Boxes.mma`: twice; until a click, which then runs the script of the gray sprite (part 3); until a click, which is dropped (part 4); until the mouse leaves the left half (part 5); without an update, so that its last picture stays. The length of the bar is the part of the score. The original only plays it on a monitor with the same number of colours, so the first frame sets `the colorDepth`.
 
 `button-transition`: a click on the gray shape (ink Matte, inverted while pressed) starts a transition of the changing area. The shape is no part of the area, so the trail next to it stays.
+
+`still-transition`: the same, but nothing changes when the transition starts. It covers the entire stage then, and the trail is wiped.
