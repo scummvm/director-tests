@@ -79,3 +79,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `checkbox-access`: the first bar is the part, `the checkBoxAccess` 0, 1 and 2. The other bars are right while the hilite of check box, radio button and push button is on. Click each button twice, then the gray field for the next part: 0 flips the hilite, 1 only switches it on, 2 changes nothing.
 
 `keep-settings`: play `first`, it goes to `second` after 2 seconds. That shows the settings which the first movie made: all bars are in the middle, because check box and timeout settings and `the timer` stay in the next movie.
+
+`drag-at-rest`: hold the gray square and keep the mouse still. The bar is the part, 2 seconds each: 1 the square is limited to a narrow rectangle, which can not be seen, 2 the rectangle gets wider and the square follows to the mouse, 3 a script puts it to the left once, it goes back to the mouse at once. After the release it stays where it is.
