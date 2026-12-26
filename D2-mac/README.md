@@ -61,3 +61,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `menu-icons`: icons in the menu bar, given by `^` in the text: with a style, a key and a tick, disabled, and one that does not exist but keeps its place. Only the drawn part of an icon counts, it is centered (the triangle has an empty row at the top).
 
 `list-modes`: the list dialog of the XCMD `DoList` with its three modes: one item, separate items (Shift adds, Command switches) and a range. A click opens it, the line below shows the result. `XCMDGlue stack` only has the name of the XCMD, ScummVM brings the rest
+
+`field-height`: three fields without and with frames, whose height in the file and in the score does not fit their four lines. Director 2 cuts off what is below the height in the file. After Lingo has set a text the field is as high as the first text, whatever is set
