@@ -63,3 +63,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `list-modes`: the list dialog of the XCMD `DoList` with its three modes: one item, separate items (Shift adds, Command switches) and a range. A click opens it, the line below shows the result. `XCMDGlue stack` only has the name of the XCMD, ScummVM brings the rest
 
 `field-height`: three fields without and with frames, whose height in the file and in the score does not fit their four lines. Director 2 cuts off what is below the height in the file. After Lingo has set a text the field is as high as the first text, whatever is set
+
+`cd-player`: the XObject `AppleAudioCD` with a disc of three tracks (`track01.mp3` to `track03.mp3`: 4, 3 and 2 seconds): play, pause twice, the next and the previous track, a segment, a time, stop, a wrong time, eject. `CD-ROM XObj` only has the name of the XObject, ScummVM brings the rest
