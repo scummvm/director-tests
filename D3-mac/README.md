@@ -89,3 +89,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `immediate-buttons`: a check box, a radio button and a push button, all with `the immediate` on. The bars are right while the hilite of check box, radio button and push button is on. It changes when the button is pressed, the release does nothing, and a held button does not look pressed.
 
 `menus`: own menus with a command key, a disabled item, a line, a check mark and all styles. The length of the bar is the item whose script has run: 2 `About`, 3 `Plain`, 4 `Off` (disabled, never runs), 5 `Checked`, 6 `Bold`, 7 `Both`.
+
+`menu-marks`: marks at odd places in the items of menus: they count anywhere in the text. Text before the first menu is ignored, empty lines are empty items, and items which only have marks do not appear. `No script` and the lines do nothing (bar: 3 after `Third`, 4 after `Fourth`).
