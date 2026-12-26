@@ -59,3 +59,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `popup-menu`: a pop-up menu of the XObject `PopMenu` with marks, opened by a click. Marks count anywhere in the text, an empty line is no item, and marks without a text belong to the next item. The length of the bar is the number of the chosen item + 1.
 
 `menu-icons`: icons in the menu bar, given by `^` in the text: with a style, a key and a tick, disabled, and one that does not exist but keeps its place. Only the drawn part of an icon counts, it is centered (the triangle has an empty row at the top).
+
+`list-modes`: the list dialog of the XCMD `DoList` with its three modes: one item, separate items (Shift adds, Command switches) and a range. A click opens it, the line below shows the result. `XCMDGlue stack` only has the name of the XCMD, ScummVM brings the rest
