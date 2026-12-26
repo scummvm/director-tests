@@ -144,3 +144,5 @@ Tests for Director 7 for Macintosh
 `click-scripts.dir`: which sprites catch clicks and rollovers, by the handlers of their behaviors and cast scripts
 
 `new-shape.dir`: members made by `new()` without media, lineSize and rect of a shape
+
+`go-in-message.dir`: a handler called with sendSprite or call goes to another frame, the calling loop goes on
