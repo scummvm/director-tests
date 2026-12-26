@@ -156,10 +156,11 @@ class Runner:
 		record.header_chunks = [(b"HEAD", b"HAUT" + struct.pack(">I", 4) + b"testHNAM" + struct.pack(">I", 4) + b"test")]
 		with open(work + "/scummvm.ini") as f:
 			record.settings = [("lastselectedgame", "test")] + [tuple(line.strip().split("=", 1)) for line in f if "=" in line]
-		# What the engine asks for in one round, which takes 10 ms here
+		# What the engine asks for in one round, which takes 10 ms here. The poll comes directly after the update:
+		# the loop of a menu does not ask for the time, and everything before the next update would be skipped
 		timer, update, poll = self.tool.RT_TIMER, self.tool.RT_SCREENUPDATE, self.tool.RT_POLL
 		for t in range(0, length, 10):
-			for kind in (timer, timer, timer, timer, update, timer, poll):
+			for kind in (timer, timer, timer, timer, timer, update, poll):
 				record.items.append(self.tool.Item(record=self.tool.Record(kind, struct.pack(">BI", kind, t), t)))
 		record.save(work + "/saves/base.rec")
 
