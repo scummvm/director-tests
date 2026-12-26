@@ -9,3 +9,5 @@ shape-sizes: rectangle, round rectangle and oval, only their size changes from f
 stretched-bitmaps: random pictures with 1 and 8 bits, reduced and enlarged to many sizes.
 
 line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two crossing lines with the ink Reverse. QuickDraw fills each row between two edges, this is not Bresenham's line.
+
+pattern-numbers: rectangles with the patterns 0 to 255, below other shapes with the pattern 65. Numbers above 64 are black.

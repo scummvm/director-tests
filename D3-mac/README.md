@@ -61,3 +61,7 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
 
 `line-slopes`: slanted lines with pens of 1 to 4 pixels and five slopes, below two crossing lines with the ink Reverse. QuickDraw fills each row between two edges, this is not Bresenham's line.
+
+`pattern-numbers`: rectangles with the patterns 0 to 255, below other shapes with the pattern 65. Numbers above 64 are black.
+
+`immediate-sprites`: two shapes with `the immediate` (left and right) and a gray one. The length of the bar is the part of the score. The press runs the script and the release does nothing, but a release over an immediate sprite runs its script if another one was pressed.
