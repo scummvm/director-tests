@@ -43,3 +43,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `keep-settings`: play `first`, it goes to `second` after 2 seconds. That shows the settings which the first movie made: all bars are in the middle, because check box and timeout settings and `the timer` stay in the next movie.
 
 `drag-at-rest`: hold the gray square and keep the mouse still. The bar is the part, 2 seconds each: 1 the square is limited to a narrow rectangle, which can not be seen, 2 the rectangle gets wider and the square follows to the mouse, 3 a script puts it to the left once, it goes back to the mouse at once. After the release it stays where it is.
+
+`text-styles`: all letters in Chicago (above) and Geneva, underlined, outlined, shadowed and outlined with a shadow. The outline of a line is one row lower than plain text, the shadow has no gaps and the underline stops around the parts of letters below it.
