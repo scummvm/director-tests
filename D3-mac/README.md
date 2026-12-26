@@ -65,3 +65,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `pattern-numbers`: rectangles with the patterns 0 to 255, below other shapes with the pattern 65. Numbers above 64 are black.
 
 `immediate-sprites`: two shapes with `the immediate` (left and right) and a gray one. The length of the bar is the part of the score. The press runs the script and the release does nothing, but a release over an immediate sprite runs its script if another one was pressed.
+
+`typed-text`: an editable field with two lines and a gray button. If exactly both lines are selected, the button goes to part 2, `the selection` contains the line end. Selecting goes on outside of the field, and a press elsewhere keeps the selection. In part 2 the typed text wraps to a second line, which has to be visible.
