@@ -27,3 +27,5 @@
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
 
 `new-types.dir`: a member of each type made by `new()`, its type and some defaults, limits of transitions, and the numbers for errors
+
+`save-movie.dir`: changes and makes members and records frames, saves itself as `saved.dir` with `saveMovie`, goes there and writes what it finds; the field "log" of `log.dir` has the same text except the list of the members. With `gPart = 3` in the Message window it does nothing. Without the recording in D6, because Director 6.0 crashes when `startMovie` records
