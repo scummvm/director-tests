@@ -55,3 +55,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `menu-marks`: marks at odd places in the items of menus: they count anywhere in the text. Text before the first menu is ignored, empty lines are empty items, and items which only have marks do not appear. `No script` and the lines do nothing (bar: 3 after `Third`, 4 after `Fourth`).
 
 `popup-menu`: a pop-up menu of the XObject `PopMenu` with marks, opened by a click. Marks count anywhere in the text, an empty line is no item, and marks without a text belong to the next item. The length of the bar is the number of the chosen item + 1.
+
+`menu-icons`: icons in the menu bar, given by `^` in the text: with a style, a key and a tick, disabled, and one that does not exist but keeps its place. Only the drawn part of an icon counts, it is centered (the triangle has an empty row at the top).
