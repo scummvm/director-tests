@@ -138,3 +138,5 @@ Tests for Director 8 for Macintosh
 `immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once
 
 `script-instances.dir`: the scriptInstanceList of sprites read, changed, shared and set by Lingo
+
+`behavior-pass.dir`: pass and stopEvent in several behaviors of a sprite, for exitFrame and sendSprite
