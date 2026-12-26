@@ -132,3 +132,5 @@ Tests for Director 8 for Macintosh
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
 
 `timeouts.dir`: when timeout objects call their handler, and which events their targets get
+
+`loc-z.dir`: which sprite the locZ draws in front, when it takes effect and when it is reset

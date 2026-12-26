@@ -132,3 +132,5 @@ Tests for Director 8.5 for Macintosh
 `start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
 
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
+
+`loc-z.dir`: which sprite the locZ draws in front, when it takes effect and when it is reset
