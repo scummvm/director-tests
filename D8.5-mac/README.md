@@ -154,3 +154,5 @@ Tests for Director 8.5 for Macintosh
 `member-size.dir`: size of sprites whose member is replaced by Lingo, with and without the stretch
 
 `cue-points.dir`: cue points of a sound: the arguments of cuePassed, isPastCuePoint with numbers and names, and the waits in the tempo channel, for sounds of the score and of Lingo
+
+`char-numbers.dir`: `numToChar` with numbers outside of 0 to 255, and which characters `symbol` keeps
