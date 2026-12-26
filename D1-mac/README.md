@@ -13,3 +13,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 pattern-numbers: rectangles with the patterns 0 to 255, below other shapes with the pattern 65. Numbers above 64 are black.
 
 `text-styles`: all letters in Chicago (above) and Geneva, underlined, outlined, shadowed and outlined with a shadow. The outline of a line is one row lower than plain text, the shadow has no gaps and the underline stops around the parts of letters below it.
+
+`more-styles`: the same with bold underlined, italic underlined, italic outlined and italic shadowed text.

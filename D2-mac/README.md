@@ -45,3 +45,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `drag-at-rest`: hold the gray square and keep the mouse still. The bar is the part, 2 seconds each: 1 the square is limited to a narrow rectangle, which can not be seen, 2 the rectangle gets wider and the square follows to the mouse, 3 a script puts it to the left once, it goes back to the mouse at once. After the release it stays where it is.
 
 `text-styles`: all letters in Chicago (above) and Geneva, underlined, outlined, shadowed and outlined with a shadow. The outline of a line is one row lower than plain text, the shadow has no gaps and the underline stops around the parts of letters below it.
+
+`more-styles`: the same with bold underlined, italic underlined, italic outlined and italic shadowed text.
