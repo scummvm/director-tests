@@ -69,3 +69,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `typed-text`: an editable field with two lines and a gray button. If exactly both lines are selected, the button goes to part 2, `the selection` contains the line end. Selecting goes on outside of the field, and a press elsewhere keeps the selection. In part 2 the typed text wraps to a second line, which has to be visible.
 
 `play-accel/Options`: `playAccel` with the accelerator movie `Boxes.mma`: twice; until a click, which then runs the script of the gray sprite (part 3); until a click, which is dropped (part 4); until the mouse leaves the left half (part 5); without an update, so that its last picture stays. The length of the bar is the part of the score. The original only plays it on a monitor with the same number of colours, so the first frame sets `the colorDepth`.
+
+`button-transition`: a click on the gray shape (ink Matte, inverted while pressed) starts a transition of the changing area. The shape is no part of the area, so the trail next to it stays.
