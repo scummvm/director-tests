@@ -138,7 +138,7 @@ class Runner:
 		for name in [movie.split("/")[0]] + [f for f in other_files(entry) if os.path.exists(os.path.join(HERE, folder, f))]:
 			target = os.path.join(work, "game", os.path.basename(name))
 			# "cp" keeps resource forks on a Mac
-			subprocess.run(["cp", "-R", os.path.join(HERE, folder, name), target], check=True)
+			subprocess.run(["cp", "-RL", os.path.join(HERE, folder, name), target], check=True)
 		mac = entry.get("platform", platform) == "mac"
 		# This file tells ScummVM the version and the platform of an unknown game
 		with open(work + "/game/d%d-%s" % (version // 100, "mac" if mac else "win"), "w") as f:
