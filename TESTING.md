@@ -115,6 +115,7 @@ input =
 	3.5 move 200 100
 	4 up 200 100
 	5 key x
+	6 key . ctrl
 ```
 
 `devtools/event_recorder_tool.py` in the source code of ScummVM describes all commands. Leave some tenths
