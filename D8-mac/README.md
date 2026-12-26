@@ -130,3 +130,5 @@ Tests for Director 8 for Macintosh
 `start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
 
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
+
+`timeouts.dir`: when timeout objects call their handler, and which events their targets get
