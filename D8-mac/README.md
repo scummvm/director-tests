@@ -140,3 +140,5 @@ Tests for Director 8 for Macintosh
 `script-instances.dir`: the scriptInstanceList of sprites read, changed, shared and set by Lingo
 
 `behavior-pass.dir`: pass and stopEvent in several behaviors of a sprite, for exitFrame and sendSprite
+
+`click-scripts.dir`: which sprites catch clicks and rollovers, by the handlers of their behaviors and cast scripts
