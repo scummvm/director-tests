@@ -136,3 +136,5 @@ Tests for Director 7 for Macintosh
 `loc-z.dir`: which sprite the locZ draws in front, when it takes effect and when it is reset
 
 `immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once
+
+`script-instances.dir`: the scriptInstanceList of sprites read, changed, shared and set by Lingo

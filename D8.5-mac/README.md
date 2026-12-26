@@ -138,3 +138,5 @@ Tests for Director 8.5 for Macintosh
 `alert-hook.dir`: what the alertHook gets for errors and alerts, and what happens after each of its answers
 
 `immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once
+
+`script-instances.dir`: the scriptInstanceList of sprites read, changed, shared and set by Lingo

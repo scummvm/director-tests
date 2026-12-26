@@ -88,3 +88,5 @@ Tests for Director 6 for Macintosh
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
 
 `immediate-behaviors.dir`: a click on an immediate sprite with two behaviors sends mouseDown and mouseUp to both at once
+
+`script-instances.dir`: the scriptInstanceList of sprites read, changed, shared and set by Lingo
