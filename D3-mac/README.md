@@ -77,3 +77,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `button-palette`: two buttons, one switches to the palette NTSC, the other to Metallic. NTSC has a second black before the last colour, which is another colour in Metallic: the text of the clicked button stays black. Needs a monitor with 256 colours.
 
 `checkbox-access`: the first bar is the part, `the checkBoxAccess` 0, 1 and 2. The other bars are right while the hilite of check box, radio button and push button is on. Click each button twice, then the gray field for the next part: 0 flips the hilite, 1 only switches it on, 2 changes nothing.
+
+`keep-settings`: play `first`, it goes to `second` after 2 seconds. That shows the settings which the first movie made: all bars are in the middle, because check box and timeout settings and `the timer` stay in the next movie.
