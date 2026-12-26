@@ -150,3 +150,5 @@ Tests for Director 8 for Macintosh
 `puppet-spans.dir`: sprites changed by Lingo, with and without `puppetSprite`, when a sprite of the score begins or ends in their channel
 
 `member-size.dir`: size of sprites whose member is replaced by Lingo, with and without the stretch
+
+`cue-points.dir`: cue points of a sound: the arguments of cuePassed, isPastCuePoint with numbers and names, and the waits in the tempo channel, for sounds of the score and of Lingo
