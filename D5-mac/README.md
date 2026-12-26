@@ -25,3 +25,5 @@
 `start-movie-again.dir`: goes to itself with `go to movie` and starts anew then
 
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
+
+`new-types.dir`: a member of each type made by `new()`, its type and some defaults, limits of transitions, and the numbers for errors

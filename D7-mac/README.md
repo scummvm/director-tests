@@ -154,3 +154,5 @@ Tests for Director 7 for Macintosh
 `cue-points.dir`: cue points of a sound: the arguments of cuePassed, isPastCuePoint with numbers and names, and the waits in the tempo channel, for sounds of the score and of Lingo
 
 `char-numbers.dir`: `numToChar` with numbers outside of 0 to 255, and which characters `symbol` keeps
+
+`new-types.dir`: a member of each type made by `new()`, its type and some defaults, limits of transitions, and the numbers for errors
