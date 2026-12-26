@@ -148,3 +148,5 @@ Tests for Director 8 for Macintosh
 `go-in-message.dir`: a handler called with sendSprite or call goes to another frame, the calling loop goes on
 
 `puppet-spans.dir`: sprites changed by Lingo, with and without `puppetSprite`, when a sprite of the score begins or ends in their channel
+
+`member-size.dir`: size of sprites whose member is replaced by Lingo, with and without the stretch
