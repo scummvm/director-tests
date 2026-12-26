@@ -94,3 +94,5 @@ Tests for Director 6 for Macintosh
 `behavior-pass.dir`: pass and stopEvent in several behaviors of a sprite, for exitFrame and sendSprite
 
 `click-scripts.dir`: which sprites catch clicks and rollovers, by the handlers of their behaviors and cast scripts
+
+`new-shape.dir`: members made by `new()` without media, lineSize and rect of a shape

@@ -1,0 +1,1 @@
+-- "sound rect(0, 0, 0, 0) . / shape rect(0, 0, 0, 0) . / movie rect(0, 0, 640, 480) . / button rect(0, 0, 200, 16) . / 0 0 0 / rect 0 0 / -1 / 3 / 0 / -1 / rect(10, 20, 40, 60) 30 40 / end / "
