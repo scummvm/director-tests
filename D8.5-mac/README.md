@@ -148,3 +148,5 @@ Tests for Director 8.5 for Macintosh
 `new-shape.dir`: members made by `new()` without media, lineSize and rect of a shape
 
 `go-in-message.dir`: a handler called with sendSprite or call goes to another frame, the calling loop goes on
+
+`puppet-spans.dir`: sprites changed by Lingo, with and without `puppetSprite`, when a sprite of the score begins or ends in their channel
