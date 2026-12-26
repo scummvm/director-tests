@@ -85,3 +85,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `text-styles`: all letters in Chicago (above) and Geneva, underlined, outlined, shadowed and outlined with a shadow. The outline of a line is one row lower than plain text, the shadow has no gaps and the underline stops around the parts of letters below it.
 
 `more-styles`: the same with bold underlined, italic underlined, italic outlined and italic shadowed text.
+
+`immediate-buttons`: a check box, a radio button and a push button, all with `the immediate` on. The bars are right while the hilite of check box, radio button and push button is on. It changes when the button is pressed, the release does nothing, and a held button does not look pressed.
