@@ -35,3 +35,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `button-transition`: a click on the gray shape (ink Matte, inverted while pressed) starts a transition of the changing area. The shape is no part of the area, so the trail next to it stays.
 
 `still-transition`: the same, but nothing changes when the transition starts. It covers the entire stage then, and the trail is wiped.
+
+`button-palette`: two buttons, one switches to the palette NTSC, the other to Metallic. NTSC has a second black before the last colour, which is another colour in Metallic: the text of the clicked button stays black. Needs a monitor with 256 colours.
