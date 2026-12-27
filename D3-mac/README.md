@@ -103,3 +103,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `list-modes`: the list dialog of the XCMD `DoList` with its three modes: one item, separate items (Shift adds, Command switches) and a range. A click opens it, the line below shows the result. `XCMDGlue stack` only has the name of the XCMD, ScummVM brings the rest
 
 `field-height`: three fields without and with frames, whose height in the file and in the score does not fit their four lines. Every text is shown completely, unlike in Director 2
+
+`panel-windows`: two windows of the XObjects `Window` and `Panel` with all kinds of controls. The field on the Stage lists what their handlers get, the newest line first; a key goes to the script for `keyDown`

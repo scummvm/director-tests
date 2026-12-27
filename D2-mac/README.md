@@ -69,3 +69,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `cd-player`: the XObject `AppleAudioCD` with a disc of three tracks (`track01.mp3` to `track03.mp3`: 4, 3 and 2 seconds): play, pause twice, the next and the previous track, a segment, a time, stop, a wrong time, eject. `CD-ROM XObj` only has the name of the XObject, ScummVM brings the rest
 
 `cd-scan`: fast forward and rewind with `AppleAudioCD`, the same disc: forward to its end, back to its start and playing on, stop, eject. Nothing happens without a disc.
+
+`panel-windows`: two windows of the XObjects `Window` and `Panel` with all kinds of controls. The field on the Stage lists what their handlers get, the newest line first; a key goes to the script for `keyDown`
