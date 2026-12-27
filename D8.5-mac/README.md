@@ -188,3 +188,5 @@ Tests for Director 8.5 for Macintosh
 `blend-values.dir`: the values which `the blend of sprite` tells after each one from 0 to 100, 150 and -5 was set, as text on the stage
 
 `key-in-loop.dir`: how `the key`, `the keyCode` and `the shiftDown` change in a repeat loop while keys are typed
+
+`key-pressed-in-loop.dir`: the same as key-in-loop, with `the keyPressed` read in the loop
