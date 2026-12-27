@@ -56,3 +56,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `window-file-again.dir`: sets `the fileName of window` to the movie which the window has already
 
 `save-movie.dir`: changes and makes members and records frames, saves itself as `saved.dir` with `saveMovie`, goes there and writes what it finds; the field "log" of `log.dir` has the same text except the list of the members. With `gPart = 3` in the Message window it does nothing. Without the recording in D6, because Director 6.0 crashes when `startMovie` records
+
+`float-constants.dir`: compares numbers from text with constants of the script and small sums, which shows how exact numbers are kept

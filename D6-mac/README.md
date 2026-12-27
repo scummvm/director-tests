@@ -112,3 +112,5 @@ Tests for Director 6 for Macintosh
 `font-map.dir`: which font, size and letters fields get from the cross-platform font map: several lines for a font, missing fonts, `Map None`, size maps, comments and wrong lines, and names set by Lingo
 
 `save-movie.dir`: changes and makes members and records frames, saves itself as `saved.dir` with `saveMovie`, goes there and writes what it finds; the field "log" of `log.dir` has the same text except the list of the members. With `gPart = 3` in the Message window it does nothing. Without the recording in D6, because Director 6.0 crashes when `startMovie` records
+
+`float-constants.dir`: compares numbers from text with constants of the script and small sums, which shows how exact numbers are kept
