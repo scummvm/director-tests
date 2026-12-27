@@ -140,3 +140,5 @@ Tests for Director 6 for Macintosh
 `key-pressed-in-loop.dir`: the same as key-in-loop, with `the keyPressed` read in the loop
 
 `go-next.dir`: when `go next`, `go previous`, `go loop`, `go the frame` and `go to frame` change the frame, seen from the script which jumps
+
+`current-sprite.dir`: `the currentSpriteNum` in handlers called with sendSprite, call and directly, also when they change the frame

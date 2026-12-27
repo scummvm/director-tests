@@ -186,3 +186,5 @@ Tests for Director 8 for Macintosh
 `blend-values.dir`: the values which `the blend of sprite` tells after each one from 0 to 100, 150 and -5 was set, as text on the stage
 
 `go-next.dir`: when `go next`, `go previous`, `go loop`, `go the frame` and `go to frame` change the frame, seen from the script which jumps
+
+`current-sprite.dir`: `the currentSpriteNum` in handlers called with sendSprite, call and directly, also when they change the frame
