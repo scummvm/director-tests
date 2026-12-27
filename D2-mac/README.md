@@ -71,3 +71,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `cd-scan`: fast forward and rewind with `AppleAudioCD`, the same disc: forward to its end, back to its start and playing on, stop, eject. Nothing happens without a disc.
 
 `panel-windows`: two windows of the XObjects `Window` and `Panel` with all kinds of controls. The field on the Stage lists what their handlers get, the newest line first; a key goes to the script for `keyDown`
+
+`value-errors.bin`: Values of texts which end in the middle of an expression
