@@ -120,3 +120,5 @@ Tests for Director 6 for Macintosh
 `call-ancestor.dir`: `callAncestor` and `call` with objects that have ancestors, with lists and with arguments; `missing 1` to `missing 7` in the Message window show the script errors
 
 `script-objects.dir`: scripts and their instances used with the list functions and with brackets, `new` of an instance, their text form, `deleteAll` and (8.0 and later) `rawNew`
+
+`sprite-behaviors.dir`: comparing lists, naming the current frame, and the numbers of behaviors which a script gives to a sprite
