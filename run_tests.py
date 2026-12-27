@@ -22,7 +22,7 @@ FOLDER = re.compile(r"D([\d.]+)-(mac|win|unit)$")
 VERSIONS = {"0": 20, "1": 100, "2": 200, "3": 300, "4": 400, "5": 500, "6": 600, "7": 700, "8": 800, "8.5": 850, "10": 1000}
 # Written by "put" into the Message window
 TEXT = re.compile(r"^-- .*$", re.M)
-KEYS = {"folders", "pictures", "text", "input", "seconds", "version", "platform", "files", "checked", "differs"}
+KEYS = {"folders", "pictures", "text", "input", "seconds", "version", "platform", "files", "checked", "differs", "seed"}
 
 
 class Failure(Exception):
@@ -148,7 +148,7 @@ class Runner:
 			f.write("[scummvm]\n\n[test]\nengineid=director\ngameid=director\ngamma_correction=false\nplatform=%s\npath=%s/game\nextrapath=%s\n" % (
 				"macintosh" if mac else "windows", work, os.path.join(self.options.source, "dists", "engine-data")))
 		return [self.options.scummvm, "--config=" + work + "/scummvm.ini", "--savepath=" + work + "/saves",
-			"--screenshotpath=" + work + "/shots", "-g", "surfacesdl", "--no-vsync", "--random-seed=1", "--start-movie=" + movie.replace("/", ":")]
+			"--screenshotpath=" + work + "/shots", "-g", "surfacesdl", "--no-vsync"] + ([] if entry.get("seed") == "movie" else ["--random-seed=1"]) + ["--start-movie=" + movie.replace("/", ":")]
 
 	def write_clock(self, work, length):
 		"""Writes a record without input whose clock runs regularly, so the pictures do not depend on the speed of the computer"""

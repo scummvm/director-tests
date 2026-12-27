@@ -204,3 +204,5 @@ Tests for Director 8.5 for Macintosh
 `method-go.dir`: handlers of a behavior called as methods of its sprite, also when they change the frame
 
 `timeout-sprite.dir`: timeouts with a sprite as target call the handlers of its behaviors, then those of the movie
+
+`random-seed.dir`: numbers of random() after setting the seed, and random() with a range

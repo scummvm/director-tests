@@ -148,3 +148,5 @@ Tests for Director 6 for Macintosh
 `text-files.dir`: importing text and HTML files with importFileInto and the fileName of a member
 
 `continued-lines.dir`: which characters continue a line in do and value()
+
+`random-seed.dir`: numbers of random() after setting the seed, and random() with a range
