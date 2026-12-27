@@ -146,3 +146,5 @@ Tests for Director 6 for Macintosh
 `own-commands.dir`: handlers with the names of commands for members (erase, duplicate, move…), called with members and with other values
 
 `text-files.dir`: importing text and HTML files with importFileInto and the fileName of a member
+
+`continued-lines.dir`: which characters continue a line in do and value()
