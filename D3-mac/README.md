@@ -72,6 +72,8 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 
 `play-accel/Keys`: `playAccel` with `loop` takes all keys. Press a letter, then Command-period: the animation ends, the bar has length 2, and the script for keys has not run. The next letter runs it (3).
 
+`play-accel/Sizes`: `playAccel` with files of other sizes than the Stage: a small one, one with a position of its own (64, 40), one larger than the Stage, and one with transitions. The Stage is hidden, each of them is in the middle of the screen; the position is not used.
+
 `button-transition`: a click on the gray shape (ink Matte, inverted while pressed) starts a transition of the changing area. The shape is no part of the area, so the trail next to it stays.
 
 `still-transition`: the same, but nothing changes when the transition starts. It covers the entire stage then, and the trail is wiped.
