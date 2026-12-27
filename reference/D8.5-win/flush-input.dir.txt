@@ -1,0 +1,6 @@
+-- "flushed: 1"
+-- "again: 0"
+-- "input after the flush: "
+-- "input without a flush: cDU"
+-- "input with a flush in its first script: pa"
+-- "keyPressed: 0"
