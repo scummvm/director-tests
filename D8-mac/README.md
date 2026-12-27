@@ -176,3 +176,5 @@ Tests for Director 8 for Macintosh
 `script-equality.dir`: comparing scripts of the same name, their instances and decimal numbers which are nearly equal
 
 `call-objects.dir`: messages which `call` sends to lists and points (7.0 and later), and the results of the commands which change lists
+
+`duplicate-script.dir`: copies of script members and of a member with a script work on their own, and which of two movie scripts with the same handler answers
