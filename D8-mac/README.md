@@ -188,3 +188,5 @@ Tests for Director 8 for Macintosh
 `go-next.dir`: when `go next`, `go previous`, `go loop`, `go the frame` and `go to frame` change the frame, seen from the script which jumps
 
 `current-sprite.dir`: `the currentSpriteNum` in handlers called with sendSprite, call and directly, also when they change the frame
+
+`own-commands.dir`: handlers with the names of commands for members (erase, duplicate, move…), called with members and with other values

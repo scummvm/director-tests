@@ -1,0 +1,1 @@
+-- "1: shape,empty end 2: empty,shape end 3: 20 end 4: empty,empty end 5: [1, 2] end 6: own-duplicate 0 end 7: own-erase end 8: own-findEmpty 0 end 9: end 10: own-preLoad end 11: end 12: own-unLoad end 13: shape,empty empty,empty own-duplicate 0 end 14: "
