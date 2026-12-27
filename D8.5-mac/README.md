@@ -180,3 +180,5 @@ Tests for Director 8.5 for Macintosh
 `call-objects.dir`: messages which `call` sends to lists and points (7.0 and later), and the results of the commands which change lists
 
 `duplicate-script.dir`: copies of script members and of a member with a script work on their own, and which of two movie scripts with the same handler answers
+
+`bitmap-tints.dir`: foreColor and backColor with values between 0 and 255 in every channel, which shows that colors are combined bit by bit
