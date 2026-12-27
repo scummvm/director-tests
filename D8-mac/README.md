@@ -162,3 +162,5 @@ Tests for Director 8 for Macintosh
 `save-movie.dir`: changes and makes members and records frames, saves itself as `saved.dir` with `saveMovie`, goes there and writes what it finds; the field "log" of `log.dir` has the same text except the list of the members. With `gPart = 3` in the Message window it does nothing. Without the recording in D6, because Director 6.0 crashes when `startMovie` records
 
 `window-boxes.dir`: a scrolling field and two windows in the look of Mac OS 9, to be used with the mouse: boxes of the title bar, size box, moving, and the first click on the Stage, which does not scroll
+
+`alert-box.dir`: two alerts, one with a short text and one with four lines, in the look of Mac OS 9; the button is pressed, left and pressed again
