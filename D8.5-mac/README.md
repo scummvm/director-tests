@@ -166,3 +166,5 @@ Tests for Director 8.5 for Macintosh
 `window-boxes.dir`: a scrolling field and two windows in the look of Mac OS 9, to be used with the mouse: boxes of the title bar, size box, moving, and the first click on the Stage, which does not scroll
 
 `alert-box.dir`: two alerts, one with a short text and one with four lines, in the look of Mac OS 9; the button is pressed, left and pressed again
+
+`preferences.dir`: stores texts with `setPref` and reads them with `getPref`, names with and without extension, empty and missing texts
