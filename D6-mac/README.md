@@ -118,3 +118,5 @@ Tests for Director 6 for Macintosh
 `preferences.dir`: stores texts with `setPref` and reads them with `getPref`, names with and without extension, empty and missing texts
 
 `call-ancestor.dir`: `callAncestor` and `call` with objects that have ancestors, with lists and with arguments; `missing 1` to `missing 7` in the Message window show the script errors
+
+`script-objects.dir`: scripts and their instances used with the list functions and with brackets, `new` of an instance, their text form, `deleteAll` and (8.0 and later) `rawNew`
