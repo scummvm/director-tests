@@ -190,3 +190,5 @@ Tests for Director 8.5 for Macintosh
 `key-in-loop.dir`: how `the key`, `the keyCode` and `the shiftDown` change in a repeat loop while keys are typed
 
 `key-pressed-in-loop.dir`: the same as key-in-loop, with `the keyPressed` read in the loop
+
+`go-next.dir`: when `go next`, `go previous`, `go loop`, `go the frame` and `go to frame` change the frame, seen from the script which jumps
