@@ -35,3 +35,5 @@
 `object-equality.dir`: factory objects compared with each other, their factory, numbers and texts. Each line of the text is the result of one script
 
 `sound-loops.dir`: which looped sounds with missing or wrong loop points still play after 1.5 seconds, as text on the stage
+
+`blend-values.dir`: the values which `the blend of sprite` tells after each one from 0 to 100, 150 and -5 was set, as text on the stage
