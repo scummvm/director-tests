@@ -174,3 +174,5 @@ Tests for Director 8.5 for Macintosh
 `script-objects.dir`: scripts and their instances used with the list functions and with brackets, `new` of an instance, their text form, `deleteAll` and (8.0 and later) `rawNew`
 
 `sprite-behaviors.dir`: sprites used as their behaviors, comparing lists, naming the current frame, and the list of sound devices
+
+`script-equality.dir`: comparing scripts of the same name, their instances and decimal numbers which are nearly equal
