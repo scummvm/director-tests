@@ -1,0 +1,1 @@
+-- "1: end 2: stay3 as3 end 3: stay4 bs4 end 4: hop7@1 5: g1 end hopped7@1 c1 end 6: 3@1 end g1 end 3@1 end 7: hop8@1 8: f2 end hopped8@2 dh82 e2 end f2 end 9: 10: stay5 hs5 end end stay5 hs5 end 11: "

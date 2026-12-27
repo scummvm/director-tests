@@ -200,3 +200,5 @@ Tests for Director 8.5 for Macintosh
 `text-files.dir`: importing text and HTML files with importFileInto and the fileName of a member
 
 `continued-lines.dir`: which characters continue a line in do and value()
+
+`method-go.dir`: handlers of a behavior called as methods of its sprite, also when they change the frame
