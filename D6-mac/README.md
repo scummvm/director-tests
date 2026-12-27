@@ -150,3 +150,5 @@ Tests for Director 6 for Macintosh
 `continued-lines.dir`: which characters continue a line in do and value()
 
 `random-seed.dir`: numbers of random() after setting the seed, and random() with a range
+
+`field-in-bitmap.dir`: Lingo puts an editable field into a sprite which has a bitmap in the score

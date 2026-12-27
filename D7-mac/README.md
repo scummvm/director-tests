@@ -204,3 +204,5 @@ Tests for Director 7 for Macintosh
 `random-seed.dir`: numbers of random() after setting the seed, and random() with a range
 
 `enter-begin.dir`: mouseEnter waits until all behaviors have got beginSprite
+
+`field-in-bitmap.dir`: Lingo puts an editable field into a sprite which has a bitmap in the score
