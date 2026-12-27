@@ -206,3 +206,5 @@ Tests for Director 8.5 for Macintosh
 `timeout-sprite.dir`: timeouts with a sprite as target call the handlers of its behaviors, then those of the movie
 
 `random-seed.dir`: numbers of random() after setting the seed, and random() with a range
+
+`enter-begin.dir`: mouseEnter waits until all behaviors have got beginSprite

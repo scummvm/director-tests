@@ -202,3 +202,5 @@ Tests for Director 7 for Macintosh
 `method-go.dir`: handlers of a behavior called as methods of its sprite, also when they change the frame
 
 `random-seed.dir`: numbers of random() after setting the seed, and random() with a range
+
+`enter-begin.dir`: mouseEnter waits until all behaviors have got beginSprite
