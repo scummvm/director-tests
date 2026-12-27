@@ -124,3 +124,5 @@ Tests for Director 6 for Macintosh
 `sprite-behaviors.dir`: comparing lists, naming the current frame, and the numbers of behaviors which a script gives to a sprite
 
 `script-equality.dir`: comparing scripts of the same name, their instances and decimal numbers which are nearly equal
+
+`call-objects.dir`: messages which `call` sends to lists and points (7.0 and later), and the results of the commands which change lists

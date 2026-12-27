@@ -174,3 +174,5 @@ Tests for Director 8 for Macintosh
 `sprite-behaviors.dir`: sprites used as their behaviors, comparing lists, naming the current frame, and the list of sound devices
 
 `script-equality.dir`: comparing scripts of the same name, their instances and decimal numbers which are nearly equal
+
+`call-objects.dir`: messages which `call` sends to lists and points (7.0 and later), and the results of the commands which change lists
