@@ -1,0 +1,7 @@
+-- "import: text note, one/two, , 0"
+-- "missing: field own, old, , 10"
+-- "field: text own, one/two, , 10"
+-- "html: text own, bold text, , 10"
+-- "tag: text own, <b>no page</b>, , 10"
+-- "bitmap: text note, one/two, , 0"
+-- "again: text tag, <b>no page</b>, , 0"

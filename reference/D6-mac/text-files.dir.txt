@@ -1,0 +1,7 @@
+-- "import: richText note, one/two, , 0"
+-- "missing: field own, old, , 10"
+-- "field: richText own, one/two, , 10"
+-- "html: richText own, <html><body><b>bold</b> text</body></html>, , 10"
+-- "tag: richText own, <b>no page</b>, , 10"
+-- "bitmap: richText note, one/two, , 0"
+-- "again: richText tag, <b>no page</b>, , 0"

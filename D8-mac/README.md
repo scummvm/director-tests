@@ -190,3 +190,5 @@ Tests for Director 8 for Macintosh
 `current-sprite.dir`: `the currentSpriteNum` in handlers called with sendSprite, call and directly, also when they change the frame
 
 `own-commands.dir`: handlers with the names of commands for members (erase, duplicate, move…), called with members and with other values
+
+`text-files.dir`: importing text and HTML files with importFileInto and the fileName of a member
