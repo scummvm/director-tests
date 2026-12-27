@@ -134,3 +134,5 @@ Tests for Director 6 for Macintosh
 `sound-loops.dir`: which looped sounds with missing or wrong loop points still play after 1.5 seconds, as text on the stage
 
 `blend-values.dir`: the values which `the blend of sprite` tells after each one from 0 to 100, 150 and -5 was set, as text on the stage
+
+`key-in-loop.dir`: how `the key`, `the keyCode` and `the shiftDown` change in a repeat loop while keys are typed
