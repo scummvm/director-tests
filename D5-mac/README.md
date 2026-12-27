@@ -33,3 +33,5 @@
 `float-constants.dir`: compares numbers from text with constants of the script and small sums, which shows how exact numbers are kept
 
 `object-equality.dir`: factory objects compared with each other, their factory, numbers and texts. Each line of the text is the result of one script
+
+`sound-loops.dir`: which looped sounds with missing or wrong loop points still play after 1.5 seconds, as text on the stage

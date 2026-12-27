@@ -180,3 +180,5 @@ Tests for Director 8 for Macintosh
 `duplicate-script.dir`: copies of script members and of a member with a script work on their own, and which of two movie scripts with the same handler answers
 
 `bitmap-tints.dir`: foreColor and backColor with values between 0 and 255 in every channel, which shows that colors are combined bit by bit
+
+`sound-loops.dir`: which looped sounds with missing or wrong loop points still play after 1.5 seconds, as text on the stage
