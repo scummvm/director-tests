@@ -6,3 +6,5 @@ Tests for Director 8.5
 `timeouts.dir`: when timeout objects call their handler, and which events their targets get
 
 `flush-input.dir`: keys and clicks during a long handler, with and without flushInputEvents()
+
+`transition-xtras.dir`: members and transitions of the Xtras DmFade, DmPack1, DmPack2, DmXtremePack, DMStars and DMWaves. Director needs these Xtras for it, ScummVM does not
