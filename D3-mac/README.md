@@ -105,3 +105,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `field-height`: three fields without and with frames, whose height in the file and in the score does not fit their four lines. Every text is shown completely, unlike in Director 2
 
 `panel-windows`: two windows of the XObjects `Window` and `Panel` with all kinds of controls. The field on the Stage lists what their handlers get, the newest line first; a key goes to the script for `keyDown`
+
+`object-equality`: factory objects compared with each other, their factory, numbers and texts. Each line of the text is the result of one script
