@@ -116,3 +116,5 @@ Tests for Director 6 for Macintosh
 `float-constants.dir`: compares numbers from text with constants of the script and small sums, which shows how exact numbers are kept
 
 `preferences.dir`: stores texts with `setPref` and reads them with `getPref`, names with and without extension, empty and missing texts
+
+`call-ancestor.dir`: `callAncestor` and `call` with objects that have ancestors, with lists and with arguments; `missing 1` to `missing 7` in the Message window show the script errors

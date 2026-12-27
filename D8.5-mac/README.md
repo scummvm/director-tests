@@ -168,3 +168,5 @@ Tests for Director 8.5 for Macintosh
 `alert-box.dir`: two alerts, one with a short text and one with four lines, in the look of Mac OS 9; the button is pressed, left and pressed again
 
 `preferences.dir`: stores texts with `setPref` and reads them with `getPref`, names with and without extension, empty and missing texts
+
+`call-ancestor.dir`: `callAncestor` and `call` with objects that have ancestors, with lists and with arguments; `missing 1` to `missing 7` in the Message window show the script errors
