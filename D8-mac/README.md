@@ -222,3 +222,5 @@ Tests for Director 8 for Macintosh
 `bitmap-palette-casts.dir`: bitmaps which use the palettes of other casts, in internal and external casts
 
 `palette-cast-order.dir`: two bitmaps with palettes of other casts, which their cast lists in another order than the movie
+
+`palette-cast-skipped.dir`: a bitmap with the palette of cast 3, the only one in the list of its cast
