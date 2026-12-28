@@ -224,3 +224,5 @@ Tests for Director 8.5 for Macintosh
 `window-click.dir`: mouse positions of clicks in a window with a title bar, before and after its rect is set
 
 `missing-cast.dir`: a cast library whose file is missing: count, name, number, fileName, members
+
+`bitmap-palette-casts.dir`: bitmaps which use the palettes of other casts, in internal and external casts
