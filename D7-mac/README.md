@@ -220,3 +220,5 @@ Tests for Director 7 for Macintosh
 `close-handler.dir`: opens, closes and hides a window; which events its movie gets, and what a "go" in closeWindow does
 
 `window-click.dir`: mouse positions of clicks in a window with a title bar, before and after its rect is set
+
+`missing-cast.dir`: a cast library whose file is missing: count, name, number, fileName, members
