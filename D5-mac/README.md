@@ -43,3 +43,5 @@
 `last-chunk.dir`: deletes the last char, word, item and line of a text, and asks for the result of a function and of a command
 
 `release-over-sprite.dir`: button pressed on one of four sprites or on the stage and let go on another: who gets mouseUp
+
+`release-outdated-lingo.dir`: the same as release-over-sprite.dir in a movie with the flag for outdated Lingo: mouseUp never reaches the frame

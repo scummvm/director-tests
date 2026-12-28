@@ -72,3 +72,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `sprite-types.dir`: a field, a button and a bitmap, each with the sprite types 1 (bitmap), 7 (text), 8 (button) and 16 (cast member) in the score
 
 `release-over-sprite.dir`: button pressed on one of four sprites or on the stage and let go on another: who gets mouseUp
+
+`release-outdated-lingo.dir`: the same as release-over-sprite.dir in a movie with the flag for outdated Lingo: mouseUp never reaches the frame
