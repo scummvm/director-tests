@@ -74,3 +74,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `release-over-sprite.dir`: button pressed on one of four sprites or on the stage and let go on another: who gets mouseUp
 
 `release-outdated-lingo.dir`: the same as release-over-sprite.dir in a movie with the flag for outdated Lingo: mouseUp never reaches the frame
+
+`text-values.dir`: 57 values of text comparison, and/or/not, offset(), sqrt() and the time code with drop frame

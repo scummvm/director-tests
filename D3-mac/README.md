@@ -113,3 +113,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `kept-trails.bin`: picture left with trails on top of a puppet, which is not drawn again in the next frames
 
 `release-over-sprite.bin`: button pressed on one of four sprites or on the stage and let go on another: who gets mouseUp, and which part of a score script runs
+
+`text-values.bin`: 57 values of text comparison, and/or/not, offset(), sqrt() and the time code with drop frame
