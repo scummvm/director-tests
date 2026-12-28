@@ -39,3 +39,5 @@
 `blend-values.dir`: the values which `the blend of sprite` tells after each one from 0 to 100, 150 and -5 was set, as text on the stage
 
 `kept-trails.dir`: picture left with trails on top of a puppet, which is not drawn again in the next frames
+
+`last-chunk.dir`: deletes the last char, word, item and line of a text, and asks for the result of a function and of a command
