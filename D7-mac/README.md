@@ -218,3 +218,5 @@ Tests for Director 7 for Macintosh
 `begin-place.dir`: places and sizes of sprites which are read right after they are set, in beginSprite, prepareFrame, enterFrame and exitFrame
 
 `close-handler.dir`: opens, closes and hides a window; which events its movie gets, and what a "go" in closeWindow does
+
+`window-click.dir`: mouse positions of clicks in a window with a title bar, before and after its rect is set
