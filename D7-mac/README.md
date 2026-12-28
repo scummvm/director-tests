@@ -216,3 +216,5 @@ Tests for Director 7 for Macintosh
 `menu-names.dir`: counts custom menus and their items and finds them by name (also with accents), the text of the menu is written by Lingo
 
 `begin-place.dir`: places and sizes of sprites which are read right after they are set, in beginSprite, prepareFrame, enterFrame and exitFrame
+
+`close-handler.dir`: opens, closes and hides a window; which events its movie gets, and what a "go" in closeWindow does
