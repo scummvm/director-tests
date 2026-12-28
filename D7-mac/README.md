@@ -224,3 +224,5 @@ Tests for Director 7 for Macintosh
 `missing-cast.dir`: a cast library whose file is missing: count, name, number, fileName, members
 
 `bitmap-palette-casts.dir`: bitmaps which use the palettes of other casts, in internal and external casts
+
+`palette-cast-order.dir`: two bitmaps with palettes of other casts, which their cast lists in another order than the movie
