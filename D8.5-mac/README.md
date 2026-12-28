@@ -216,3 +216,5 @@ Tests for Director 8.5 for Macintosh
 `release-outside.dir`: who gets mouseUp and mouseUpOutside if the button is released on another sprite, or none
 
 `menu-names.dir`: counts custom menus and their items and finds them by name (also with accents), the text of the menu is written by Lingo
+
+`begin-place.dir`: places and sizes of sprites which are read right after they are set, in beginSprite, prepareFrame, enterFrame and exitFrame
