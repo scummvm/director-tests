@@ -76,3 +76,7 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `release-outdated-lingo.dir`: the same as release-over-sprite.dir in a movie with the flag for outdated Lingo: mouseUp never reaches the frame
 
 `text-values.dir`: 57 values of text comparison, and/or/not, offset(), sqrt() and the time code with drop frame
+
+`marker-jumps.dir`: markers at frames 5, 10 and 15; marker(), go loop, go next and go previous from different frames
+
+`marker-jumps-none.dir`: the same as marker-jumps.dir without markers: every jump goes to frame 1
