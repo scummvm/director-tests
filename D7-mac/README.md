@@ -206,3 +206,5 @@ Tests for Director 7 for Macintosh
 `enter-begin.dir`: mouseEnter waits until all behaviors have got beginSprite
 
 `field-in-bitmap.dir`: Lingo puts an editable field into a sprite which has a bitmap in the score
+
+`kept-trails.dir`: picture left with trails on top of a puppet, which is not drawn again in the next frames

@@ -152,3 +152,5 @@ Tests for Director 6 for Macintosh
 `random-seed.dir`: numbers of random() after setting the seed, and random() with a range
 
 `field-in-bitmap.dir`: Lingo puts an editable field into a sprite which has a bitmap in the score
+
+`kept-trails.dir`: picture left with trails on top of a puppet, which is not drawn again in the next frames

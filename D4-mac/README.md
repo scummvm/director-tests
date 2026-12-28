@@ -64,3 +64,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `sound-loops.dir`: which looped sounds with missing or wrong loop points still play after 1.5 seconds, as text on the stage
 
 `blend-values.dir`: the values which `the blend of sprite` tells after each one from 0 to 100, 150 and -5 was set, as text on the stage
+
+`kept-trails.dir`: picture left with trails on top of a puppet, which is not drawn again in the next frames
