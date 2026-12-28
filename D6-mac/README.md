@@ -158,3 +158,5 @@ Tests for Director 6 for Macintosh
 `last-chunk.dir`: deletes the last char, word, item and line of a text, and asks for the result of a function and of a command
 
 `release-outside.dir`: who gets mouseUp and mouseUpOutside if the button is released on another sprite, or none
+
+`menu-names.dir`: counts custom menus and their items and finds them by name (also with accents), the text of the menu is written by Lingo
