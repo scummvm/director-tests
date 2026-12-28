@@ -70,3 +70,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `last-chunk.dir`: deletes the last char, word, item and line of a text, and asks for the result of a function and of a command
 
 `sprite-types.dir`: a field, a button and a bitmap, each with the sprite types 1 (bitmap), 7 (text), 8 (button) and 16 (cast member) in the score
+
+`release-over-sprite.dir`: button pressed on one of four sprites or on the stage and let go on another: who gets mouseUp

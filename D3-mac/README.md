@@ -111,3 +111,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `value-errors.bin`: Values of texts which end in the middle of an expression
 
 `kept-trails.bin`: picture left with trails on top of a puppet, which is not drawn again in the next frames
+
+`release-over-sprite.bin`: button pressed on one of four sprites or on the stage and let go on another: who gets mouseUp, and which part of a score script runs

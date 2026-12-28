@@ -1,0 +1,8 @@
+-- "frame plain mouse 1"
+-- "frame plain mouse 2"
+-- "sprite 1 plain mouse 1"
+-- "cast 2 mouseUp 2"
+-- "cast 2 mouseDown 2"
+-- "sprite 1 plain mouse 1"
+-- "cast 2 mouseDown 3"
+-- "sprite 1 plain mouse 1"
