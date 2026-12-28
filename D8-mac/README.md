@@ -206,3 +206,5 @@ Tests for Director 8 for Macintosh
 `field-in-bitmap.dir`: Lingo puts an editable field into a sprite which has a bitmap in the score
 
 `last-chunk.dir`: deletes the last char, word, item and line of a text, and asks for the result of a function and of a command
+
+`release-outside.dir`: who gets mouseUp and mouseUpOutside if the button is released on another sprite, or none
