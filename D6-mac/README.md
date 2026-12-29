@@ -212,3 +212,5 @@ Tests for Director 6 for Macintosh
 `linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)
 
 `japanese-equal.dir`: which characters are equal: full-width and ASCII, forms of kana. In Director 4 also the order.
+
+`japanese-order.dir`: the order of kana, full-width and half-width characters.
