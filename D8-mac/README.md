@@ -226,3 +226,5 @@ Tests for Director 8 for Macintosh
 `palette-cast-skipped.dir`: a bitmap with the palette of cast 3, the only one in the list of its cast
 
 `picture-members.dir`: members with QuickDraw pictures, with all inks, colors and sizes
+
+`picture-with-bitmaps.dir`: a picture member with bitmaps and shapes, Director for Windows shows only the bitmaps since 7

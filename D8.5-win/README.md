@@ -8,3 +8,5 @@ Tests for Director 8.5
 `flush-input.dir`: keys and clicks during a long handler, with and without flushInputEvents()
 
 `transition-xtras.dir`: members and transitions of the Xtras DmFade, DmPack1, DmPack2, DmXtremePack, DMStars and DMWaves. Director needs these Xtras for it, ScummVM does not
+
+`picture-with-bitmaps.dir`: a picture member with bitmaps and shapes, Director for Windows shows only the bitmaps since 7

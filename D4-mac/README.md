@@ -82,3 +82,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `marker-jumps-none.dir`: the same as marker-jumps.dir without markers: every jump goes to frame 1
 
 `picture-members.dir`: members with QuickDraw pictures, with all inks, colors and sizes
+
+`picture-with-bitmaps.dir`: a picture member with bitmaps and shapes, Director for Windows shows only the bitmaps since 7
