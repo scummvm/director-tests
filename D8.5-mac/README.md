@@ -236,3 +236,5 @@ Tests for Director 8.5 for Macintosh
 `picture-with-bitmaps.dir`: a picture member with bitmaps and shapes, Director for Windows shows only the bitmaps since 7
 
 `do-variables.dir`: which variables `do` and `value` read and change
+
+`null-values.dir`: `<Null>` as the result of messages without a handler, and as `me` without an object
