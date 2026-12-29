@@ -6,3 +6,5 @@ Tests for Director MX 2004 (10.1)
 `core-objects.dir`: methods and properties of `_movie`, `_player`, `_sound`, `_mouse`, `_key`, `_system` and `_global`
 
 `display-template.dir`: `the displayTemplate`, `mergeDisplayTemplate` and `mergeProps`, a movie saved with a changed template and opened in a window, `propList`
+
+`window-events.dir`: `openWindow`, `closeWindow`, `activateWindow`, `deactivateWindow`, `moveWindow` and `resizeWindow`, also for the stage
