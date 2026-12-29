@@ -1,1 +1,1 @@
--- "prepareMovie:paletteIndex( 0 ) beginSprite1:paletteIndex( 0 ) prepareFrame1:paletteIndex( 0 ) startMovie:paletteIndex( 255 ) beginSprite3:paletteIndex( 255 ) prepareFrame3:paletteIndex( 255 ) enterFrame3:paletteIndex( 255 ) "
+-- "prepareMovie:paletteIndex( 0 ) beginSprite1:paletteIndex( 0 ) prepareFrame1:paletteIndex( 0 ) startMovie:paletteIndex( 255 ) beginSprite3:paletteIndex( 255 ) prepareFrame3:paletteIndex( 255 ) enterFrame3:paletteIndex( 255 ) enterFrame3:paletteIndex( 255 ) "
