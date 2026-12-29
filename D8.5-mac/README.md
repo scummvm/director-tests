@@ -272,3 +272,5 @@ Tests for Director 8.5 for Macintosh
 `import-with-field.dir`: Whether importFileInto shows the new picture at once
 
 `media-with-field.dir`: Whether a new media of a member shows at once
+
+`member-command-values.dir`: What duplicate, move, erase and copyToClipBoard return
