@@ -178,3 +178,5 @@ Tests for Director 6 for Macintosh
 `rich-text-inks.dir`: rich text with all inks over another one and the stage, the last four rows with a blend of 50
 
 `rich-text-blends.dir`: rich text with the ink blend and all blends from 0 to 100 in steps of 5
+
+`picture-members.dir`: members with QuickDraw pictures, with all inks, colors and sizes

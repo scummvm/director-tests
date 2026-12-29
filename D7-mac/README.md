@@ -228,3 +228,5 @@ Tests for Director 7 for Macintosh
 `palette-cast-order.dir`: two bitmaps with palettes of other casts, which their cast lists in another order than the movie
 
 `palette-cast-skipped.dir`: a bitmap with the palette of cast 3, the only one in the list of its cast
+
+`picture-members.dir`: members with QuickDraw pictures, with all inks, colors and sizes
