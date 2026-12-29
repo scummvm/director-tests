@@ -88,3 +88,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `do-variables.dir`: which variables `do` and `value` read and change
 
 `oval-sizes.dir`: ovals and round rectangles of different sizes, filled and as outlines
+
+`shape-borders.dir`: filled ovals, round and plain rectangles with borders and patterns

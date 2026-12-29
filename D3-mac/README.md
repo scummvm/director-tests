@@ -121,3 +121,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `do-variables.bin`: which variables `do` and `value` read and change
 
 `oval-sizes.dir`: ovals and round rectangles of different sizes, filled and as outlines
+
+`shape-borders.dir`: filled ovals, round and plain rectangles with borders and patterns

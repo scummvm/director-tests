@@ -196,3 +196,5 @@ Tests for Director 6 for Macintosh
 `window-events.dir`: the events of a window which Lingo opens, moves, resizes, hides, changes and closes
 
 `oval-sizes.dir`: ovals and round rectangles of different sizes, filled and as outlines
+
+`shape-borders.dir`: filled ovals, round and plain rectangles with borders and patterns
