@@ -262,3 +262,5 @@ Tests for Director 8.5 for Macintosh
 `bitmap-linked.dir`: linked pictures with and without dither on a stage with 256 colors
 
 `linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)
+
+`linked-import.dir`: importFileInto with #linked, with and without #dither, on a stage with 256 colors
