@@ -240,3 +240,5 @@ Tests for Director 6 for Macintosh
 `member-command-values.dir`: What duplicate, move, erase and copyToClipBoard return
 
 `scroll-bars.dir`: Scroll bars of fields and text members, clicked and dragged
+
+`go-in-exitframe.dir`: What happens before `go` in `exitFrame` returns

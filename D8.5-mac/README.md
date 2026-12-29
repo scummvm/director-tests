@@ -282,3 +282,5 @@ Tests for Director 8.5 for Macintosh
 `text-fonts.dir`: Fonts of html and rtf, and what replaces missing ones
 
 `scroll-bars.dir`: Scroll bars of fields and text members, clicked and dragged
+
+`go-in-exitframe.dir`: What happens before `go` in `exitFrame` returns
