@@ -226,3 +226,5 @@ Tests for Director 6 for Macintosh
 `japanese-date.dir`: the form of `the date` and `the time`, without values which change.
 
 `new-field-align.dir`: the alignment of a field made with `new(#field)`: center before 7, then left.
+
+`menu-items-in-do.dir`: `the number of menuItems` in the text of a script.
