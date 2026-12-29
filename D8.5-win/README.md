@@ -12,3 +12,5 @@ Tests for Director 8.5
 `picture-with-bitmaps.dir`: a picture member with bitmaps and shapes, Director for Windows shows only the bitmaps since 7
 
 `do-variables.dir`: which variables `do` and `value` read and change
+
+`japanese-equal.dir`: which characters are equal: full-width and ASCII, forms of kana. In Director 4 also the order.

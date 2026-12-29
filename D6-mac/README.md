@@ -210,3 +210,5 @@ Tests for Director 6 for Macintosh
 `window-film-loop.dir`: a film loop in a window shows the members of its own movie, not the ones of the stage (needs `stretched-loop.dir`)
 
 `linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)
+
+`japanese-equal.dir`: which characters are equal: full-width and ASCII, forms of kana. In Director 4 also the order.
