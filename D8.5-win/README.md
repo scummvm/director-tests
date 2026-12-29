@@ -20,3 +20,5 @@ Tests for Director 8.5
 `japanese-breaks.dir`: which of two characters may stand on both sides of a line break (kinsoku), as 0 and 1 for each pair: letters, kana, brackets, punctuation, half-width.
 
 `japanese-lingo.dir`: full-width letters, digits and operators in scripts, Japanese names of variables and symbols.
+
+`japanese-names.dir`: which members are found by a name with other forms of its letters and kana, and which one of two such members. Every search has its own name, since Director remembers the results.
