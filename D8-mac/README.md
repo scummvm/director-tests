@@ -272,3 +272,5 @@ Tests for Director 8 for Macintosh
 `member-command-values.dir`: What duplicate, move, erase and copyToClipBoard return
 
 `change-in-event.dir`: Which changes a script shows before its handler ends
+
+`text-selection.dir`: Colors and width of the selection of text members
