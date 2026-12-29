@@ -73,3 +73,5 @@ line-slopes: slanted lines with pens of 1 to 4 pixels and five slopes, below two
 `panel-windows`: two windows of the XObjects `Window` and `Panel` with all kinds of controls. The field on the Stage lists what their handlers get, the newest line first; a key goes to the script for `keyDown`
 
 `value-errors.bin`: Values of texts which end in the middle of an expression
+
+`do-variables.bin`: which variables `do` and `value` read and change

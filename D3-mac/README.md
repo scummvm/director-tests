@@ -117,3 +117,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `text-values.bin`: 57 values of text comparison, and/or/not, offset(), sqrt() and the time code with drop frame
 
 `picture-members.dir`: members with QuickDraw pictures, with all inks, colors and sizes
+
+`do-variables.bin`: which variables `do` and `value` read and change

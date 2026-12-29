@@ -10,3 +10,5 @@ Tests for Director 8.5
 `transition-xtras.dir`: members and transitions of the Xtras DmFade, DmPack1, DmPack2, DmXtremePack, DMStars and DMWaves. Director needs these Xtras for it, ScummVM does not
 
 `picture-with-bitmaps.dir`: a picture member with bitmaps and shapes, Director for Windows shows only the bitmaps since 7
+
+`do-variables.dir`: which variables `do` and `value` read and change

@@ -228,3 +228,5 @@ Tests for Director 8 for Macintosh
 `picture-members.dir`: members with QuickDraw pictures, with all inks, colors and sizes
 
 `picture-with-bitmaps.dir`: a picture member with bitmaps and shapes, Director for Windows shows only the bitmaps since 7
+
+`do-variables.dir`: which variables `do` and `value` read and change
