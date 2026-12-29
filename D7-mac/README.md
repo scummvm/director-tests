@@ -270,3 +270,5 @@ Tests for Director 7 for Macintosh
 `scroll-bars.dir`: Scroll bars of fields and text members, clicked and dragged
 
 `go-in-exitframe.dir`: What happens before `go` in `exitFrame` returns
+
+`go-in-enterframe.dir`: What happens before `go` in `enterFrame` returns
