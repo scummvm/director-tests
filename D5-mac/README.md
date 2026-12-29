@@ -57,3 +57,5 @@
 `rich-text-scrolled.dir`: cropped rich text with a scroll position, a negative one, and none with the height 0
 
 `rich-text-inks.dir`: rich text with all inks over another one and the stage, the last four rows with a blend of 50
+
+`rich-text-blends.dir`: rich text with the ink blend and all blends from 0 to 100 in steps of 5
