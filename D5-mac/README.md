@@ -51,3 +51,5 @@
 `marker-jumps.dir`: markers at frames 5, 10 and 15; marker(), go loop, go next and go previous from different frames
 
 `marker-jumps-none.dir`: the same as marker-jumps.dir without markers: every jump goes to frame 1
+
+`rich-text-frames.dir`: rich text in the frame types adjust to fit, scrolling (with clicks on the arrow) and cropped

@@ -170,3 +170,5 @@ Tests for Director 6 for Macintosh
 `missing-cast.dir`: a cast library whose file is missing: count, name, number, fileName, members
 
 `bitmap-palette-casts.dir`: bitmaps which use the palettes of other casts, in internal and external casts
+
+`rich-text-frames.dir`: rich text in the frame types adjust to fit, scrolling (with clicks on the arrow) and cropped
