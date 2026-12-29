@@ -22,3 +22,5 @@ Tests for Director 8.5
 `japanese-lingo.dir`: full-width letters, digits and operators in scripts, Japanese names of variables and symbols.
 
 `japanese-names.dir`: which members are found by a name with other forms of its letters and kana, and which one of two such members. Every search has its own name, since Director remembers the results.
+
+`japanese-date.dir`: the form of `the date` and `the time`, without values which change.
