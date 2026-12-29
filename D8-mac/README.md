@@ -260,3 +260,5 @@ Tests for Director 8 for Macintosh
 `linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)
 
 `linked-import.dir`: importFileInto with #linked, with and without #dither, on a stage with 256 colors
+
+`picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before

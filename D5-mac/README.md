@@ -73,3 +73,5 @@
 `shape-castNum.dir`: castNum, pattern, type and stretch of shapes without a member
 
 `puppet-types.dir`: the type of puppets in empty channels, set before and after castNum
+
+`picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before

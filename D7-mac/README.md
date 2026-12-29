@@ -256,3 +256,5 @@ Tests for Director 7 for Macintosh
 `window-film-loop.dir`: a film loop in a window shows the members of its own movie, not the ones of the stage (needs `stretched-loop.dir`)
 
 `linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)
+
+`picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before

@@ -96,3 +96,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `puppet-types.dir`: the type of puppets in empty channels, set before and after castNum
 
 `japanese-equal.dir`: which characters are equal: full-width and ASCII, forms of kana. In Director 4 also the order.
+
+`picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before

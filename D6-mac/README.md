@@ -228,3 +228,5 @@ Tests for Director 6 for Macintosh
 `new-field-align.dir`: the alignment of a field made with `new(#field)`: center before 7, then left.
 
 `menu-items-in-do.dir`: `the number of menuItems` in the text of a script.
+
+`picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before
