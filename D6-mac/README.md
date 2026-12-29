@@ -216,3 +216,5 @@ Tests for Director 6 for Macintosh
 `japanese-order.dir`: the order of kana, full-width and half-width characters.
 
 `japanese-chars.dir`: characters of two bytes are one character in `char`, `length`, `offset`, `contains`, `put`, `delete`.
+
+`japanese-breaks.dir`: which of two characters may stand on both sides of a line break (kinsoku), as 0 and 1 for each pair: letters, kana, brackets, punctuation, half-width.
