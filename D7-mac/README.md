@@ -254,3 +254,5 @@ Tests for Director 7 for Macintosh
 `sprite-props.dir`: properties of the behaviors as `the PROPERTY of sprite`
 
 `window-film-loop.dir`: a film loop in a window shows the members of its own movie, not the ones of the stage (needs `stretched-loop.dir`)
+
+`linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)

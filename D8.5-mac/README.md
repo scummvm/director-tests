@@ -260,3 +260,5 @@ Tests for Director 8.5 for Macintosh
 `bitmap-dither.dir`: the property dither of members and members with another palette on a stage with 256 colors
 
 `bitmap-linked.dir`: linked pictures with and without dither on a stage with 256 colors
+
+`linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)
