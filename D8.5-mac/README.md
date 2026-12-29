@@ -238,3 +238,5 @@ Tests for Director 8.5 for Macintosh
 `do-variables.dir`: which variables `do` and `value` read and change
 
 `null-values.dir`: `<Null>` as the result of messages without a handler, and as `me` without an object
+
+`removed-lingo.dir`: words which Director 7 does not know any more, and what an unknown one does

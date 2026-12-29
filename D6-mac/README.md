@@ -188,3 +188,5 @@ Tests for Director 6 for Macintosh
 `moveable-own-place.dir`: own positions of moveable sprites in channels which are empty in some frames
 
 `null-values.dir`: `<Null>` as the result of messages without a handler, and as `me` without an object
+
+`removed-lingo.dir`: words which Director 7 does not know any more, and what an unknown one does
