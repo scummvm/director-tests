@@ -19,7 +19,7 @@ import zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FOLDER = re.compile(r"D([\d.]+)-(mac|win|unit)$")
-VERSIONS = {"0": 20, "1": 100, "2": 200, "3": 300, "4": 400, "5": 500, "6": 600, "7": 700, "8": 800, "8.5": 850, "10": 1000}
+VERSIONS = {"0": 20, "1": 100, "2": 200, "3": 300, "4": 400, "5": 500, "6": 600, "7": 700, "8": 800, "8.5": 850, "10": 1000, "11.5": 1150}
 # Written by "put" into the Message window
 TEXT = re.compile(r"^-- .*$", re.M)
 KEYS = {"folders", "pictures", "text", "input", "seconds", "version", "platform", "files", "checked", "differs", "seed"}
