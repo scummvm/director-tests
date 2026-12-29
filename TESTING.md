@@ -93,6 +93,7 @@ python3 run_tests.py new/scummvm --source ~/scummvm --reference /some/folder
    | `files` | other files which the movie needs, separated by commas. Folders which do not have one play without it |
    | `version` | another version than the one of the folder, for example 310 |
    | `platform` | `win` or `mac`: play it like the other one than the folder says |
+   | `language` | language of the system, `ja` for Japanese movies |
    | `checked` | versions of Director in which the reference was compared with the original. Without it nobody has done so |
    | `differs` | what these versions do differently: the reference is known to be wrong there |
 
