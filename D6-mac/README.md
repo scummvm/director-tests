@@ -172,3 +172,5 @@ Tests for Director 6 for Macintosh
 `bitmap-palette-casts.dir`: bitmaps which use the palettes of other casts, in internal and external casts
 
 `rich-text-frames.dir`: rich text in the frame types adjust to fit, scrolling (with clicks on the arrow) and cropped
+
+`rich-text-scrolled.dir`: cropped rich text with a scroll position, a negative one, and none with the height 0

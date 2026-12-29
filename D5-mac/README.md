@@ -53,3 +53,5 @@
 `marker-jumps-none.dir`: the same as marker-jumps.dir without markers: every jump goes to frame 1
 
 `rich-text-frames.dir`: rich text in the frame types adjust to fit, scrolling (with clicks on the arrow) and cropped
+
+`rich-text-scrolled.dir`: cropped rich text with a scroll position, a negative one, and none with the height 0
