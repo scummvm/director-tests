@@ -125,3 +125,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `shape-borders.dir`: filled ovals, round and plain rectangles with borders and patterns
 
 `shape-castNum.dir`: castNum, pattern, type and stretch of shapes without a member
+
+`puppet-types.dir`: the type of puppets in empty channels, set before and after castNum

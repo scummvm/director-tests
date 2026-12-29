@@ -242,3 +242,5 @@ Tests for Director 8 for Macintosh
 `window-events.dir`: the events of a window which Lingo opens, moves, resizes, hides, changes and closes
 
 `shape-castNum.dir`: castNum, pattern, type and stretch of shapes without a member
+
+`puppet-types.dir`: the type of puppets in empty channels, set before and after castNum
