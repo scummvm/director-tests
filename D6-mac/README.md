@@ -214,3 +214,5 @@ Tests for Director 6 for Macintosh
 `japanese-equal.dir`: which characters are equal: full-width and ASCII, forms of kana. In Director 4 also the order.
 
 `japanese-order.dir`: the order of kana, full-width and half-width characters.
+
+`japanese-chars.dir`: characters of two bytes are one character in `char`, `length`, `offset`, `contains`, `put`, `delete`.

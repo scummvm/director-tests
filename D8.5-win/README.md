@@ -14,3 +14,5 @@ Tests for Director 8.5
 `do-variables.dir`: which variables `do` and `value` read and change
 
 `japanese-equal.dir`: which characters are equal: full-width and ASCII, forms of kana. In Director 4 also the order.
+
+`japanese-chars.dir`: characters of two bytes are one character in `char`, `length`, `offset`, `contains`, `put`, `delete`.
