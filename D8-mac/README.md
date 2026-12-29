@@ -248,3 +248,5 @@ Tests for Director 8 for Macintosh
 `sprite-calls.dir`: calling handlers of the behaviors with their sprite as the first argument
 
 `sprite-props.dir`: properties of the behaviors as `the PROPERTY of sprite`
+
+`window-film-loop.dir`: a film loop in a window shows the members of its own movie, not the ones of the stage (needs `stretched-loop.dir`)
