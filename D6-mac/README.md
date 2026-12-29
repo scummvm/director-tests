@@ -244,3 +244,5 @@ Tests for Director 6 for Macintosh
 `go-in-exitframe.dir`: What happens before `go` in `exitFrame` returns
 
 `go-in-enterframe.dir`: What happens before `go` in `enterFrame` returns
+
+`play-in-exitframe.dir`: What happens before the round of `exitFrame` goes on after `play`
