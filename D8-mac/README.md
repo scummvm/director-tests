@@ -278,3 +278,5 @@ Tests for Director 8 for Macintosh
 `text-fonts.dir`: Fonts of html and rtf, and what replaces missing ones
 
 `scroll-bars.dir`: Scroll bars of fields and text members, clicked and dragged
+
+`play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`

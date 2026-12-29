@@ -129,3 +129,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `puppet-types.dir`: the type of puppets in empty channels, set before and after castNum
 
 `picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before
+
+`play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`

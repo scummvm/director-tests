@@ -274,3 +274,5 @@ Tests for Director 7 for Macintosh
 `go-in-enterframe.dir`: What happens before `go` in `enterFrame` returns
 
 `play-in-exitframe.dir`: What happens before the round of `exitFrame` goes on after `play`
+
+`play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`
