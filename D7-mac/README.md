@@ -266,3 +266,5 @@ Tests for Director 7 for Macintosh
 `media-with-field.dir`: Whether a new media of a member shows at once
 
 `member-command-values.dir`: What duplicate, move, erase and copyToClipBoard return
+
+`scroll-bars.dir`: Scroll bars of fields and text members, clicked and dragged

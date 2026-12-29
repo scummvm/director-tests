@@ -280,3 +280,5 @@ Tests for Director 8.5 for Macintosh
 `text-selection.dir`: Colors and width of the selection of text members
 
 `text-fonts.dir`: Fonts of html and rtf, and what replaces missing ones
+
+`scroll-bars.dir`: Scroll bars of fields and text members, clicked and dragged
