@@ -240,3 +240,5 @@ Tests for Director 8 for Macintosh
 `loop-spans.dir`: which sprites end and begin when the movie plays on from its last frame to frame 1
 
 `window-events.dir`: the events of a window which Lingo opens, moves, resizes, hides, changes and closes
+
+`shape-castNum.dir`: castNum, pattern, type and stretch of shapes without a member

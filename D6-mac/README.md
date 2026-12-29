@@ -198,3 +198,5 @@ Tests for Director 6 for Macintosh
 `oval-sizes.dir`: ovals and round rectangles of different sizes, filled and as outlines
 
 `shape-borders.dir`: filled ovals, round and plain rectangles with borders and patterns
+
+`shape-castNum.dir`: castNum, pattern, type and stretch of shapes without a member
