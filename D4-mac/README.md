@@ -100,3 +100,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before
 
 `duplicate-with-field.dir`: Whether duplicate shows the new member at once
+
+`import-with-field.dir`: Whether importFileInto shows the new picture at once
