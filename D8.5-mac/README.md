@@ -274,3 +274,5 @@ Tests for Director 8.5 for Macintosh
 `media-with-field.dir`: Whether a new media of a member shows at once
 
 `member-command-values.dir`: What duplicate, move, erase and copyToClipBoard return
+
+`change-in-event.dir`: Which changes a script shows before its handler ends
