@@ -274,3 +274,5 @@ Tests for Director 8 for Macintosh
 `change-in-event.dir`: Which changes a script shows before its handler ends
 
 `text-selection.dir`: Colors and width of the selection of text members
+
+`text-fonts.dir`: Fonts of html and rtf, and what replaces missing ones
