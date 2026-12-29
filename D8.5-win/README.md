@@ -18,3 +18,5 @@ Tests for Director 8.5
 `japanese-chars.dir`: characters of two bytes are one character in `char`, `length`, `offset`, `contains`, `put`, `delete`.
 
 `japanese-breaks.dir`: which of two characters may stand on both sides of a line break (kinsoku), as 0 and 1 for each pair: letters, kana, brackets, punctuation, half-width.
+
+`japanese-lingo.dir`: full-width letters, digits and operators in scripts, Japanese names of variables and symbols.
