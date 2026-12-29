@@ -224,3 +224,5 @@ Tests for Director 6 for Macintosh
 `japanese-names.dir`: which members are found by a name with other forms of its letters and kana, and which one of two such members. Every search has its own name, since Director remembers the results.
 
 `japanese-date.dir`: the form of `the date` and `the time`, without values which change.
+
+`new-field-align.dir`: the alignment of a field made with `new(#field)`: center before 7, then left.
