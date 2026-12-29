@@ -256,3 +256,5 @@ Tests for Director 8.5 for Macintosh
 `window-film-loop.dir`: a film loop in a window shows the members of its own movie, not the ones of the stage (needs `stretched-loop.dir`)
 
 `import-dither.dir`: importFileInto with and without `#dither` on a stage with 256 colors (needs `colors.bmp` and `palette.gif`)
+
+`bitmap-dither.dir`: the property dither of members and members with another palette on a stage with 256 colors
