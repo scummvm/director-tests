@@ -262,3 +262,5 @@ Tests for Director 8 for Macintosh
 `linked-import.dir`: importFileInto with #linked, with and without #dither, on a stage with 256 colors
 
 `picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before
+
+`duplicate-with-field.dir`: Whether duplicate shows the new member at once

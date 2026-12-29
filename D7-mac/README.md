@@ -258,3 +258,5 @@ Tests for Director 7 for Macintosh
 `linked-picture.dir`: size and regPoint of a bitmap member after a new fileName (za.pict, zb.pict, zc.pict)
 
 `picture-with-field.dir`: A new picture of a member shows at once, together with a field changed before
+
+`duplicate-with-field.dir`: Whether duplicate shows the new member at once
