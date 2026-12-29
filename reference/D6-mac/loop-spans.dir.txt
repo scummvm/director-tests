@@ -1,0 +1,1 @@
+-- "beginF-5 beginA2 beginA4 beginA6 /1:80 beginA3 /2:80 endA4 beginA5 /3:300 endA3 /4:300 endA5 beginA4 /1:300 beginA3 /2:300 endA4 beginA5 /3:300 endA3 /4:300 endA5 beginA4 /1:300 beginA3 /2:300 endA4 beginA5 /3:300 endA3 /4:300 endA5 beginA4 /1:300 beginA3 /2:300 endA4 beginA5 /3:300 endA3 /4:300 "

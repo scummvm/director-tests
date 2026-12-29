@@ -236,3 +236,5 @@ Tests for Director 8 for Macintosh
 `null-values.dir`: `<Null>` as the result of messages without a handler, and as `me` without an object
 
 `removed-lingo.dir`: words which Director 7 does not know any more, and what an unknown one does
+
+`loop-spans.dir`: which sprites end and begin when the movie plays on from its last frame to frame 1
