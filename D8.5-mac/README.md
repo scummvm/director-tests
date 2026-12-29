@@ -242,3 +242,5 @@ Tests for Director 8.5 for Macintosh
 `removed-lingo.dir`: words which Director 7 does not know any more, and what an unknown one does
 
 `loop-spans.dir`: which sprites end and begin when the movie plays on from its last frame to frame 1
+
+`window-events.dir`: the events of a window which Lingo opens, moves, resizes, hides, changes and closes
