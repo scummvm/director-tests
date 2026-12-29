@@ -286,3 +286,5 @@ Tests for Director 8.5 for Macintosh
 `go-in-exitframe.dir`: What happens before `go` in `exitFrame` returns
 
 `go-in-enterframe.dir`: What happens before `go` in `enterFrame` returns
+
+`go-in-timeout.dir`: What happens before `go` in the `exitFrame` of a timeout object returns
