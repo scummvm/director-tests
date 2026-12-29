@@ -248,3 +248,7 @@ Tests for Director 7 for Macintosh
 `shape-castNum.dir`: castNum, pattern, type and stretch of shapes without a member
 
 `puppet-types.dir`: the type of puppets in empty channels, set before and after castNum
+
+`sprite-calls.dir`: calling handlers of the behaviors with their sprite as the first argument
+
+`sprite-props.dir`: properties of the behaviors as `the PROPERTY of sprite`
