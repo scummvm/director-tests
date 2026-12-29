@@ -250,3 +250,5 @@ Tests for Director 8 for Macintosh
 `sprite-props.dir`: properties of the behaviors as `the PROPERTY of sprite`
 
 `window-film-loop.dir`: a film loop in a window shows the members of its own movie, not the ones of the stage (needs `stretched-loop.dir`)
+
+`import-dither.dir`: importFileInto with and without `#dither` on a stage with 256 colors (needs `colors.bmp` and `palette.gif`)
