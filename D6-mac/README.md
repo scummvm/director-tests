@@ -194,3 +194,5 @@ Tests for Director 6 for Macintosh
 `loop-spans.dir`: which sprites end and begin when the movie plays on from its last frame to frame 1
 
 `window-events.dir`: the events of a window which Lingo opens, moves, resizes, hides, changes and closes
+
+`oval-sizes.dir`: ovals and round rectangles of different sizes, filled and as outlines

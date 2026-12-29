@@ -119,3 +119,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `picture-members.dir`: members with QuickDraw pictures, with all inks, colors and sizes
 
 `do-variables.bin`: which variables `do` and `value` read and change
+
+`oval-sizes.dir`: ovals and round rectangles of different sizes, filled and as outlines
