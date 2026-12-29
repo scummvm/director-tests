@@ -174,3 +174,5 @@ Tests for Director 6 for Macintosh
 `rich-text-frames.dir`: rich text in the frame types adjust to fit, scrolling (with clicks on the arrow) and cropped
 
 `rich-text-scrolled.dir`: cropped rich text with a scroll position, a negative one, and none with the height 0
+
+`rich-text-inks.dir`: rich text with all inks over another one and the stage, the last four rows with a blend of 50
