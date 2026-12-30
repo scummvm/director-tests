@@ -304,3 +304,5 @@ Tests for Director 6 for Macintosh
 `film-loop-steps.dir`: when film loops step on, slow frames, `updateStage` and jumps
 
 `text-border-inks.dir`: fields with border, gutter and shadow in 16 inks
+
+`text-gutter-inks.dir`: fields with two of border, gutter and shadow in 16 inks
