@@ -306,3 +306,5 @@ Tests for Director 6 for Macintosh
 `text-border-inks.dir`: fields with border, gutter and shadow in 16 inks
 
 `text-gutter-inks.dir`: fields with two of border, gutter and shadow in 16 inks
+
+`text-ink-colors.dir`: fields with colours of the sprite in several inks
