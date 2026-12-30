@@ -328,3 +328,5 @@ Tests for Director 6 for Macintosh
 `film-loop-late.dir`: which frame of a film loop is shown when it begins in the third frame of another film loop
 
 `film-loop-puppet.dir`: which frame of a film loop is shown when a script puts it into a sprite and calls `updateStage`
+
+`film-loop-sounds.dir`: the sound channels of a film loop against those of the movie: `soundBusy()` in each frame
