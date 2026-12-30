@@ -143,3 +143,5 @@
 `sound-after-jump.dir`: `sound playFile` over `go to movie` and back
 
 `short-loops.dir`: which sounds with loops of 1, 2 and 3 frames still play after 1.5 seconds
+
+`film-loop-updates.dir`: `updateStage` in a long handler: film loops stand still in Director 4 and go on in 5
