@@ -85,3 +85,5 @@
 `member-command-values.dir`: What duplicate, move, erase and copyToClipBoard return
 
 `play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`
+
+`button-inks.dir`: Buttons and fields with all inks on a colored stage
