@@ -143,3 +143,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `short-loops.dir`: which sounds with loops of 1, 2 and 3 frames still play after 1.5 seconds
 
 `score-sound-short-loop.dir`: a sound of the score whose loop has a single frame, it plays once
+
+`score-sound-stop.dir`: a sound of the score after `sound stop`
