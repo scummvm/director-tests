@@ -310,3 +310,5 @@ Tests for Director 7 for Macintosh
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
 
 `go-in-stepframe.dir`: "go" to another frame and back in the stepFrame of an object in the actorList
+
+`step-transition.dir`: stepFrame of an object in the actorList in a frame with a transition

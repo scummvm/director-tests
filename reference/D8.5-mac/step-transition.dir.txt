@@ -1,0 +1,1 @@
+-- "en1 ex1 st.1.2 pf2 en2 ex2 st.2.1 pf1 en1 ex1 st.3.2 pf2 en2 ex2 st.4.1 pf1 en1 ex1 st.5.1 pf2 en2 rest2 pf2 en2 ex2 st.6.1 pf1 en1 ex1 st.7.2 pf2 en2 ex2 st.8.1 pf1 en1 ex1 "

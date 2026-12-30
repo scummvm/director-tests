@@ -107,3 +107,5 @@
 `value-chars.dir`: value() of texts with characters which mean nothing in Lingo, and of unfinished expressions
 
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
+
+`step-transition.dir`: stepFrame of an object in the actorList in a frame with a transition
