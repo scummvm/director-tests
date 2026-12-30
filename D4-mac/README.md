@@ -140,3 +140,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `key-after-jump.dir`: keys typed into a field whose key script goes to another frame
 
 `film-loop-steps.dir`: when film loops step on, slow frames, `updateStage` and jumps
+
+`text-border-inks.dir`: fields with border, gutter and shadow in 16 inks
