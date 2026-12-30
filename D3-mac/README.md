@@ -135,3 +135,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `transition-types.bin`: plays the 52 types of score transitions, one after the other
 
 `menu-bar-overflow`: a menu bar with more titles than fit
+
+`menu-long-title`: a menu with a title which is wider than the screen

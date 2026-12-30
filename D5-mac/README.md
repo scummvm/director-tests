@@ -91,3 +91,5 @@
 `transition-types.dir`: plays the 52 types of score transitions, one after the other
 
 `menu-bar-overflow.dir`: a menu bar with more titles than fit
+
+`menu-long-title.dir`: a menu with a title which is wider than the screen

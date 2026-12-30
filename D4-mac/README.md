@@ -110,3 +110,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `button-inks.dir`: Buttons and fields with all inks on a colored stage
 
 `menu-bar-overflow.dir`: a menu bar with more titles than fit
+
+`menu-long-title.dir`: a menu with a title which is wider than the screen

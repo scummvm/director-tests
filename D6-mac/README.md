@@ -256,3 +256,5 @@ Tests for Director 6 for Macintosh
 `window-close.dir`: which of two windows, or the stage, gets active when the other one is closed, hidden, forgotten or moved to the back
 
 `menu-bar-overflow.dir`: a menu bar with more titles than fit
+
+`menu-long-title.dir`: a menu with a title which is wider than the screen
