@@ -368,3 +368,5 @@ Tests for Director 8.5 for Macintosh
 `film-loop-behaviors.dir`: behaviors of sprites in film loops, also in a loop inside a loop: when they get `new`, `beginSprite` and `endSprite`, with `the spriteNum of me`
 
 `film-loop-behavior-clicks.dir`: mouse events of behaviors in film loops, with `the clickOn`, `the rollOver`, `rollOver(N)`, `the mouseMember` and `the mouseChar`
+
+`wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event

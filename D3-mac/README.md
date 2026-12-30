@@ -145,3 +145,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `score-sound-short-loop.dir`: a sound of the score whose loop has a single frame, it plays once
 
 `score-sound-stop.dir`: a sound of the score after `sound stop`
+
+`wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event

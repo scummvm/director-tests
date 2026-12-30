@@ -330,3 +330,5 @@ Tests for Director 6 for Macintosh
 `film-loop-puppet.dir`: which frame of a film loop is shown when a script puts it into a sprite and calls `updateStage`
 
 `film-loop-sounds.dir`: the sound channels of a film loop against those of the movie: `soundBusy()` in each frame
+
+`wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event
