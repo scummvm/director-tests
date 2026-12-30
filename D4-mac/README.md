@@ -134,3 +134,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `go-in-stepframe-again.dir`: an object in the actorList which uses "go" in several stepFrames
 
 `field-order.dir`: an editable field with sprites above it, letters are typed
+
+`video-wait.dir`: the tempo channel waits for the end of a video: a plain one, with control bar (playing, not started), looping, with `stopTime`, backwards, paused at the start, stopped (needs `clock.mov`)

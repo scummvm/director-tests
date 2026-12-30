@@ -1,0 +1,5 @@
+-- "1: waited 24 0"
+-- "2: goes on 18 1"
+-- "3: goes on 18 0"
+-- "4: waited "
+-- "5: waited 20 0"
