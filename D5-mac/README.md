@@ -95,3 +95,5 @@
 `menu-long-title.dir`: a menu with a title which is wider than the screen
 
 `menu-long-items.dir`: menus with long words, and with 60 rows
+
+`window-palette.dir`: windows of type 49 with a short and a long title, active and not
