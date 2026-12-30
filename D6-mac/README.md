@@ -270,3 +270,5 @@ Tests for Director 6 for Macintosh
 `window-palette.dir`: windows of type 49 with a short and a long title, active and not
 
 `window-narrow.dir`: the rect of windows which are too small for their title bar, for each windowType
+
+`field-focus.dir`: which field is edited after "the editable" and "the visible" of a sprite, hilite and a change of the member
