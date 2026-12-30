@@ -130,3 +130,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
 
 `step-transition.dir`: stepFrame of an object in the actorList in a frame with a transition
+
+`go-in-stepframe-again.dir`: an object in the actorList which uses "go" in several stepFrames
