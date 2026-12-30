@@ -101,3 +101,5 @@
 `palette-order.dir`: the order of two palettes (windows of type 49) and an ordinary window
 
 `field-focus-early.dir`: which field is edited after "the editableText" and "the visible" of a sprite, hilite and a change of the member
+
+`field-start.dir`: a field which startMovie makes editable, and its selection afterwards

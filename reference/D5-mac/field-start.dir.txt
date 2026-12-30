@@ -1,0 +1,1 @@
+-- "start=0,18,one two three four;set=2,6,e tw;size=2,6,e tw;shown=2,6,e tw;put=2,6,e tw;putshown=2,6,e tw;enter=2,6,e tw;exit=2,6,e tw;enter=0,0,0;exit=0,0,0;enter=0,0,0;exit=0,0,0;"
