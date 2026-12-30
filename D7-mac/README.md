@@ -300,3 +300,5 @@ Tests for Director 7 for Macintosh
 `field-focus.dir`: which field is edited after "the editable" and "the visible" of a sprite, hilite and a change of the member
 
 `field-focus-order.dir`: selection of an edited field when the member, the size or the text changes, with autoTab, hilite and several sprites
+
+`field-focus-member.dir`: an edited field when "the editable" of its member changes too, alone and after the one of the sprite
