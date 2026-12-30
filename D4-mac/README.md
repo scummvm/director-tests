@@ -138,3 +138,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `video-wait.dir`: the tempo channel waits for the end of a video: a plain one, with control bar (playing, not started), looping, with `stopTime`, backwards, paused at the start, stopped (needs `clock.mov`)
 
 `key-after-jump.dir`: keys typed into a field whose key script goes to another frame
+
+`film-loop-steps.dir`: when film loops step on, slow frames, `updateStage` and jumps

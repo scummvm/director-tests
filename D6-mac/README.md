@@ -300,3 +300,5 @@ Tests for Director 6 for Macintosh
 `film-loop-clicks.dir`: mouse events of sprites in film loops, with `the clickOn` and `the rollover`
 
 `key-after-jump.dir`: keys typed into a field whose key script goes to another frame
+
+`film-loop-steps.dir`: when film loops step on, slow frames, `updateStage` and jumps
