@@ -137,3 +137,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `menu-bar-overflow`: a menu bar with more titles than fit
 
 `menu-long-title`: a menu with a title which is wider than the screen
+
+`menu-long-items`: menus with long words, and with 60 rows

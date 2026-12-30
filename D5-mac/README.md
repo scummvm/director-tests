@@ -93,3 +93,5 @@
 `menu-bar-overflow.dir`: a menu bar with more titles than fit
 
 `menu-long-title.dir`: a menu with a title which is wider than the screen
+
+`menu-long-items.dir`: menus with long words, and with 60 rows
