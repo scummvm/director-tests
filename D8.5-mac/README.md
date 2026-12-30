@@ -324,3 +324,5 @@ Tests for Director 8.5 for Macintosh
 `window-tiny.dir`: the size of windows which never got a rect and show the small movie tiny.dir, for each windowType
 
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
+
+`go-in-stepframe.dir`: "go" to another frame and back in the stepFrame of an object in the actorList

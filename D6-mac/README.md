@@ -280,3 +280,5 @@ Tests for Director 6 for Macintosh
 `value-chars.dir`: value() of texts with characters which mean nothing in Lingo, and of unfinished expressions
 
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
+
+`go-in-stepframe.dir`: "go" to another frame and back in the stepFrame of an object in the actorList
