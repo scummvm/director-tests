@@ -89,3 +89,5 @@
 `button-inks.dir`: Buttons and fields with all inks on a colored stage
 
 `transition-types.dir`: plays the 52 types of score transitions, one after the other
+
+`menu-bar-overflow.dir`: a menu bar with more titles than fit

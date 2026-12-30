@@ -108,3 +108,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`
 
 `button-inks.dir`: Buttons and fields with all inks on a colored stage
+
+`menu-bar-overflow.dir`: a menu bar with more titles than fit
