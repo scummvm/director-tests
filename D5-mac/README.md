@@ -123,3 +123,5 @@
 `jump-in-idle.dir`: a script of the stage goes to a frame and to a movie while a window gets idle events
 
 `film-loop-clicks.dir`: mouse events of sprites in film loops, with `the clickOn` and `the rollover`
+
+`key-after-jump.dir`: keys typed into a field whose key script goes to another frame
