@@ -288,3 +288,5 @@ Tests for Director 6 for Macintosh
 `field-order.dir`: an editable field with sprites above it, letters are typed
 
 `video-sprites.dir`: one digital video in two sprites, each with its own time and rate (needs `clock.mov`)
+
+`video-depths.dir`: uncompressed films with 1, 2, 4, 8, 16, 24 and 32 bits (needs `depth*.mov`)
