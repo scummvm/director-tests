@@ -306,3 +306,5 @@ Tests for Director 8.5 for Macintosh
 `window-types.dir`: the frames of all windowTypes, also without a title and without a visible title
 
 `window-close-box.dir`: closing two windows with their close boxes, which one gets active
+
+`message-go.dir`: messages to several behaviors, the first one changes the frame
