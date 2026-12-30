@@ -304,3 +304,5 @@ Tests for Director 7 for Macintosh
 `field-focus-member.dir`: an edited field when "the editable" of its member changes too, alone and after the one of the sprite
 
 `value-chars.dir`: value() of texts with characters which mean nothing in Lingo, and of unfinished expressions
+
+`window-tiny.dir`: the size of windows which never got a rect and show the small movie tiny.dir, for each windowType
