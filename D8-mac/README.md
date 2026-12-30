@@ -316,3 +316,5 @@ Tests for Director 8 for Macintosh
 `field-order.dir`: an editable field with sprites above it, letters are typed
 
 `unlisted-cast.dir`: a bitmap with a palette of an external cast which only its cast knows, not the movie (needs `palette.cst`, `picture.cst`)
+
+`film-loop-behaviors.dir`: behaviors of sprites in film loops, also in a loop inside a loop: when they get `new`, `beginSprite` and `endSprite`, with `the spriteNum of me`

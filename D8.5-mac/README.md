@@ -364,3 +364,5 @@ Tests for Director 8.5 for Macintosh
 `sound-after-jump.dir`: `sound playFile` over `go to movie` and back
 
 `short-loops.dir`: which sounds with loops of 1, 2 and 3 frames still play after 1.5 seconds
+
+`film-loop-behaviors.dir`: behaviors of sprites in film loops, also in a loop inside a loop: when they get `new`, `beginSprite` and `endSprite`, with `the spriteNum of me`
