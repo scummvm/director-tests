@@ -308,3 +308,5 @@ Tests for Director 8.5 for Macintosh
 `window-close-box.dir`: closing two windows with their close boxes, which one gets active
 
 `message-go.dir`: messages to several behaviors, the first one changes the frame
+
+`window-palette.dir`: windows of type 49 with a short and a long title, active and not
