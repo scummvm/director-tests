@@ -118,3 +118,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `menu-long-lines.dir`: lines of a menu with more than 127 characters repeat the line before
 
 `window-palette.dir`: windows of type 49 with a short and a long title, active and not
+
+`palette-order.dir`: the order of two palettes (windows of type 49) and an ordinary window
