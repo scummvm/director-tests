@@ -114,3 +114,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `menu-long-title.dir`: a menu with a title which is wider than the screen
 
 `menu-long-items.dir`: menus with long words, and with 60 rows
+
+`menu-long-lines.dir`: lines of a menu with more than 127 characters repeat the line before
