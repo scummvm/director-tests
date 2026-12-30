@@ -133,3 +133,5 @@
 `text-gutter-inks.dir`: fields with two of border, gutter and shadow in 16 inks
 
 `text-ink-colors.dir`: fields with colours of the sprite in several inks
+
+`text-border-ink-colors.dir`: fields with a border and colours of the sprite in several inks
