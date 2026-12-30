@@ -113,3 +113,5 @@
 `go-in-stepframe-again.dir`: an object in the actorList which uses "go" in several stepFrames
 
 `field-order.dir`: an editable field with sprites above it, letters are typed
+
+`video-sprites.dir`: one digital video in two sprites, each with its own time and rate (needs `clock.mov`)

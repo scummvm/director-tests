@@ -286,3 +286,5 @@ Tests for Director 6 for Macintosh
 `step-transition.dir`: stepFrame of an object in the actorList in a frame with a transition
 
 `field-order.dir`: an editable field with sprites above it, letters are typed
+
+`video-sprites.dir`: one digital video in two sprites, each with its own time and rate (needs `clock.mov`)
