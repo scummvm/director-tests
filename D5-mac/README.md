@@ -139,3 +139,5 @@
 `score-sound-stop.dir`: a sound of the score after `sound stop`
 
 `score-sound-puppet.dir`: a sound of the score after `puppetSound`
+
+`sound-after-jump.dir`: `sound playFile` over `go to movie` and back
