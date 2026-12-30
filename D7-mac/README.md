@@ -340,3 +340,5 @@ Tests for Director 7 for Macintosh
 `text-border-ink-colors.dir`: fields with a border and colours of the sprite in several inks
 
 `score-sound-stop.dir`: a sound of the score after `sound stop`
+
+`score-sound-puppet.dir`: a sound of the score after `puppetSound`
