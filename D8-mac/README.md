@@ -280,3 +280,5 @@ Tests for Director 8 for Macintosh
 `scroll-bars.dir`: Scroll bars of fields and text members, clicked and dragged
 
 `play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`
+
+`transition-types.dir`: plays the 52 types of score transitions, one after the other

@@ -30,3 +30,5 @@ Tests for Director 8.5
 `old-score-scripts.dir`: Score scripts of a Director 5 movie, which has no behaviors yet, get the mouse events
 
 `old-score-outdated-lingo.dir`: The same in a movie with the flag for outdated Lingo
+
+`transition-types-windows.dir`: plays the 52 types of score transitions, one after the other

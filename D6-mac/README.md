@@ -250,3 +250,5 @@ Tests for Director 6 for Macintosh
 `play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`
 
 `button-inks.dir`: Buttons and fields with all inks on a colored stage
+
+`transition-types.dir`: plays the 52 types of score transitions, one after the other
