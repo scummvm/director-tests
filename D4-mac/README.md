@@ -120,3 +120,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `window-palette.dir`: windows of type 49 with a short and a long title, active and not
 
 `palette-order.dir`: the order of two palettes (windows of type 49) and an ordinary window
+
+`field-focus-early.dir`: which field is edited after "the editableText" and "the visible" of a sprite, hilite and a change of the member
