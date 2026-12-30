@@ -286,3 +286,5 @@ Tests for Director 7 for Macintosh
 `menu-long-title.dir`: a menu with a title which is wider than the screen
 
 `menu-long-items.dir`: menus with long words, and with 60 rows
+
+`window-types.dir`: the frames of all windowTypes, also without a title and without a visible title
