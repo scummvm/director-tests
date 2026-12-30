@@ -296,3 +296,5 @@ Tests for Director 6 for Macintosh
 `unlisted-cast.dir`: a bitmap with a palette of an external cast which only its cast knows, not the movie (needs `bitmaps.cst`, `picture.cst`, `the-fourth-cast-of-the-film.cst`)
 
 `jump-in-idle.dir`: a script of the stage goes to a frame and to a movie while a window gets idle events
+
+`film-loop-clicks.dir`: mouse events of sprites in film loops, with `the clickOn` and `the rollover`

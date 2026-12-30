@@ -121,3 +121,5 @@
 `video-wait.dir`: the tempo channel waits for the end of a video: a plain one, with control bar (playing, not started), looping, with `stopTime`, backwards, paused at the start, stopped (needs `clock.mov`)
 
 `jump-in-idle.dir`: a script of the stage goes to a frame and to a movie while a window gets idle events
+
+`film-loop-clicks.dir`: mouse events of sprites in film loops, with `the clickOn` and `the rollover`
