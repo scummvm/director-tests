@@ -306,3 +306,5 @@ Tests for Director 8 for Macintosh
 `field-focus-order.dir`: selection of an edited field when the member, the size or the text changes, with autoTab, hilite and several sprites
 
 `field-focus-member.dir`: an edited field when "the editable" of its member changes too, alone and after the one of the sprite
+
+`value-chars.dir`: value() of texts with characters which mean nothing in Lingo, and of unfinished expressions
