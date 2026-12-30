@@ -348,3 +348,5 @@ Tests for Director 7 for Macintosh
 `short-loops.dir`: which sounds with loops of 1, 2 and 3 frames still play after 1.5 seconds
 
 `film-loop-behaviors.dir`: behaviors of sprites in film loops, also in a loop inside a loop: when they get `new`, `beginSprite` and `endSprite`, with `the spriteNum of me`
+
+`film-loop-behavior-clicks.dir`: mouse events of behaviors in film loops, with `the clickOn`, `the rollOver`, `rollOver(N)`, `the mouseMember` and `the mouseChar`
