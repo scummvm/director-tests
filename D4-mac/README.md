@@ -148,3 +148,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `text-ink-colors.dir`: fields with colours of the sprite in several inks
 
 `text-border-ink-colors.dir`: fields with a border and colours of the sprite in several inks
+
+`score-sound-stop.dir`: a sound of the score after `sound stop`
