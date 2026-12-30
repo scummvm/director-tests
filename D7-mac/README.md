@@ -306,3 +306,5 @@ Tests for Director 7 for Macintosh
 `value-chars.dir`: value() of texts with characters which mean nothing in Lingo, and of unfinished expressions
 
 `window-tiny.dir`: the size of windows which never got a rect and show the small movie tiny.dir, for each windowType
+
+`sprite-number.dir`: fractions, void and 0 as the number of a sprite

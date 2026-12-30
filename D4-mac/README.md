@@ -126,3 +126,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `field-start.dir`: a field which startMovie makes editable, and its selection afterwards
 
 `value-chars.dir`: value() of texts with characters which mean nothing in Lingo, and of unfinished expressions
+
+`sprite-number.dir`: fractions, void and 0 as the number of a sprite

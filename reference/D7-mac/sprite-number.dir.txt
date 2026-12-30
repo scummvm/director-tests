@@ -1,0 +1,1 @@
+-- "1: sprite 3.4000: 30 sprite 3.6000: 40 end 2: set sprite 3.4000: 31 40 set sprite 3.6000: 31 41 sprite : 0 set sprite : 31 41 end 3: locH of sprite 0: 0 ink of sprite 0: 0 foreColor of sprite 0: 0 puppet of sprite 0: 0 width of sprite 0: 0 trails of sprite 0: 0 constraint of sprite 0: 0 cursor of sprite 0: 4 end 4: "
