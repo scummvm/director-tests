@@ -326,3 +326,5 @@ Tests for Director 8.5 for Macintosh
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
 
 `go-in-stepframe.dir`: "go" to another frame and back in the stepFrame of an object in the actorList
+
+`go-in-prepare.dir`: "go" to another frame and back in the prepareFrame of the target of a timeout object
