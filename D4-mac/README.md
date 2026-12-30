@@ -158,3 +158,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `short-loops.dir`: which sounds with loops of 1, 2 and 3 frames still play after 1.5 seconds
 
 `film-loop-updates.dir`: `updateStage` in a long handler: film loops stand still in Director 4 and go on in 5
+
+`film-loop-clicks.dir`: mouse events of sprites in film loops, with `the clickOn`, `rollOver(N)`, `the mouseCast` and `the mouseChar`
