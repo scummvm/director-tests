@@ -141,3 +141,5 @@
 `score-sound-puppet.dir`: a sound of the score after `puppetSound`
 
 `sound-after-jump.dir`: `sound playFile` over `go to movie` and back
+
+`short-loops.dir`: which sounds with loops of 1, 2 and 3 frames still play after 1.5 seconds

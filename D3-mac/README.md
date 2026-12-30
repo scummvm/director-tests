@@ -139,3 +139,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `menu-long-title`: a menu with a title which is wider than the screen
 
 `menu-long-items`: menus with long words, and with 60 rows
+
+`short-loops.dir`: which sounds with loops of 1, 2 and 3 frames still play after 1.5 seconds
