@@ -252,3 +252,5 @@ Tests for Director 6 for Macintosh
 `button-inks.dir`: Buttons and fields with all inks on a colored stage
 
 `transition-types.dir`: plays the 52 types of score transitions, one after the other
+
+`window-close.dir`: which of two windows, or the stage, gets active when the other one is closed, hidden, forgotten or moved to the back

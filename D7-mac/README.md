@@ -278,3 +278,5 @@ Tests for Director 7 for Macintosh
 `play-return.dir`: The frame `play done` returns to, for `play` in `enterFrame`, `idle` and `exitFrame`
 
 `transition-types.dir`: plays the 52 types of score transitions, one after the other
+
+`window-close.dir`: which of two windows, or the stage, gets active when the other one is closed, hidden, forgotten or moved to the back
