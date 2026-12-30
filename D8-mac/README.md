@@ -298,3 +298,5 @@ Tests for Director 8 for Macintosh
 `message-go.dir`: messages to several behaviors, the first one changes the frame
 
 `window-palette.dir`: windows of type 49 with a short and a long title, active and not
+
+`window-narrow.dir`: the rect of windows which are too small for their title bar, for each windowType
