@@ -26,3 +26,7 @@ Tests for Director 8.5
 `japanese-date.dir`: the form of `the date` and `the time`, without values which change.
 
 `new-field-align.dir`: the alignment of a field made with `new(#field)`: center before 7, then left.
+
+`old-score-scripts.dir`: Score scripts of a Director 5 movie, which has no behaviors yet, get the mouse events
+
+`old-score-outdated-lingo.dir`: The same in a movie with the flag for outdated Lingo
