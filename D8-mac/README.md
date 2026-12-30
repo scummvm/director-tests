@@ -322,3 +322,5 @@ Tests for Director 8 for Macintosh
 `film-loop-frames.dir`: which frame of a film loop is shown: one that begins, one that comes back, one inside another film loop
 
 `film-loop-late.dir`: which frame of a film loop is shown when it begins in the third frame of another film loop
+
+`film-loop-puppet.dir`: which frame of a film loop is shown when a script puts it into a sprite and calls `updateStage`
