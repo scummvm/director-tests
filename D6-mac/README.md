@@ -322,3 +322,5 @@ Tests for Director 6 for Macintosh
 `film-loop-behaviors.dir`: behaviors of sprites in film loops, also in a loop inside a loop: when they get `new`, `beginSprite` and `endSprite`, with `the spriteNum of me`
 
 `film-loop-behavior-clicks.dir`: mouse events of behaviors in film loops, with `the clickOn`, `the rollOver`, `rollOver(N)`, `the mouseMember` and `the mouseChar`
+
+`film-loop-frames.dir`: which frame of a film loop is shown: one that begins, one that comes back, one inside another film loop

@@ -318,3 +318,5 @@ Tests for Director 8 for Macintosh
 `unlisted-cast.dir`: a bitmap with a palette of an external cast which only its cast knows, not the movie (needs `palette.cst`, `picture.cst`)
 
 `film-loop-behaviors.dir`: behaviors of sprites in film loops, also in a loop inside a loop: when they get `new`, `beginSprite` and `endSprite`, with `the spriteNum of me`
+
+`film-loop-frames.dir`: which frame of a film loop is shown: one that begins, one that comes back, one inside another film loop
