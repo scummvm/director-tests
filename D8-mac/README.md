@@ -314,3 +314,5 @@ Tests for Director 8 for Macintosh
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
 
 `field-order.dir`: an editable field with sprites above it, letters are typed
+
+`unlisted-cast.dir`: a bitmap with a palette of an external cast which only its cast knows, not the movie (needs `palette.cst`, `picture.cst`)

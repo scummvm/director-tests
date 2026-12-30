@@ -1,0 +1,1 @@
+-- "palettes 1/2=1 1/3=327681 1/4=196609 2/2=131073 3/2=196609 4/2=262145 5/2=327681, cast 1: Internal 10, cast 2: zwei 2, cast 3: drei 2, cast 4: vier 2 (picture.cst), cast 5: palette 2 (palette.cst)"

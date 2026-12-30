@@ -338,3 +338,5 @@ Tests for Director 8.5 for Macintosh
 `video-depths.dir`: uncompressed films with 1, 2, 4, 8, 16, 24 and 32 bits (needs `depth*.mov`)
 
 `video-wait.dir`: the tempo channel waits for the end of a video: a plain one, with control bar (playing, not started), looping, with `stopTime`, backwards, paused at the start, stopped (needs `clock.mov`)
+
+`unlisted-cast.dir`: a bitmap with a palette of an external cast which only its cast knows, not the movie (needs `palette.cst`, `picture.cst`)
