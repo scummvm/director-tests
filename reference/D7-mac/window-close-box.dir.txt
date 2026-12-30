@@ -1,0 +1,8 @@
+-- "w:open"
+-- "w:activate"
+-- "v:open"
+-- "w:deactivate"
+-- "v:activate"
+-- "v:close"
+-- "w:activate"
+-- "w:close"

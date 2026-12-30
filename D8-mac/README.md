@@ -292,3 +292,5 @@ Tests for Director 8 for Macintosh
 `menu-long-items.dir`: menus with long words, and with 60 rows
 
 `window-types.dir`: the frames of all windowTypes, also without a title and without a visible title
+
+`window-close-box.dir`: closing two windows with their close boxes, which one gets active

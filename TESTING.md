@@ -89,6 +89,7 @@ python3 run_tests.py new/scummvm --source ~/scummvm --reference /some/folder
    | `text` | `yes`: compare the text too |
    | `seconds` | how long the movie plays (without pictures: 16) |
    | `seed` | `movie`: the randomSeed set by the movie counts, otherwise it is always 1 |
+   | `desktop` | `yes`: with the desktop around the stage (1024 x 768), for windows beside the stage |
    | `input` | mouse and keys, see below |
    | `files` | other files which the movie needs, separated by commas. Folders which do not have one play without it |
    | `version` | another version than the one of the folder, for example 310 |
