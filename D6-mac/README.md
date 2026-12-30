@@ -294,3 +294,5 @@ Tests for Director 6 for Macintosh
 `video-wait.dir`: the tempo channel waits for the end of a video: a plain one, with control bar (playing, not started), looping, with `stopTime`, backwards, paused at the start, stopped (needs `clock.mov`)
 
 `unlisted-cast.dir`: a bitmap with a palette of an external cast which only its cast knows, not the movie (needs `bitmaps.cst`, `picture.cst`, `the-fourth-cast-of-the-film.cst`)
+
+`jump-in-idle.dir`: a script of the stage goes to a frame and to a movie while a window gets idle events
