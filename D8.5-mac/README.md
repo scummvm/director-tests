@@ -330,3 +330,5 @@ Tests for Director 8.5 for Macintosh
 `go-in-prepare.dir`: "go" to another frame and back in the prepareFrame of the target of a timeout object
 
 `step-transition.dir`: stepFrame of an object in the actorList in a frame with a transition
+
+`field-order.dir`: an editable field with sprites above it, letters are typed

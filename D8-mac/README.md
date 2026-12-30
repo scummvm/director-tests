@@ -312,3 +312,5 @@ Tests for Director 8 for Macintosh
 `window-tiny.dir`: the size of windows which never got a rect and show the small movie tiny.dir, for each windowType
 
 `sprite-number.dir`: fractions, void and 0 as the number of a sprite
+
+`field-order.dir`: an editable field with sprites above it, letters are typed

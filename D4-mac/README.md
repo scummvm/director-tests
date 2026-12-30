@@ -132,3 +132,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `step-transition.dir`: stepFrame of an object in the actorList in a frame with a transition
 
 `go-in-stepframe-again.dir`: an object in the actorList which uses "go" in several stepFrames
+
+`field-order.dir`: an editable field with sprites above it, letters are typed

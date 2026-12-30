@@ -284,3 +284,5 @@ Tests for Director 6 for Macintosh
 `go-in-stepframe.dir`: "go" to another frame and back in the stepFrame of an object in the actorList
 
 `step-transition.dir`: stepFrame of an object in the actorList in a frame with a transition
+
+`field-order.dir`: an editable field with sprites above it, letters are typed
