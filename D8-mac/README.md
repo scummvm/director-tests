@@ -338,3 +338,5 @@ Tests for Director 8 for Macintosh
 `point-values.dir`: what points and rects keep: fractions, VOID, texts and lists
 
 `field-hilite.dir`: `hilite` of parts of fields which are not edited: again, behind the end, with new text, font, place and color, in two sprites
+
+`field-hilite-redraw.dir`: which changes take away the `hilite` of a field which is not edited: another sprite over it, the same place, text, font or color again, ink, member, visible
