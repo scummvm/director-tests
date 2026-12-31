@@ -16,3 +16,5 @@ Tests for Director MX 2004 (10.1)
 `flash-tab.dir`: clicks and tabs between two fields and the texts of a Flash movie
 
 `flash-clicks.dir`: clicks on a Flash sprite without a script and on a sprite below it
+
+`flash-jumps.dir`: `go` in the events and links of a Flash movie, in lock step and with its own frame rate
