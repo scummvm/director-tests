@@ -332,3 +332,5 @@ Tests for Director 6 for Macintosh
 `film-loop-sounds.dir`: the sound channels of a film loop against those of the movie: `soundBusy()` in each frame
 
 `wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event
+
+`key-behaviors.dir`: keys which the behaviors of an editable field keep, pass on or stop, also with a jump; the field ends with "acjlm"

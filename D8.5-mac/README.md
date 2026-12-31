@@ -370,3 +370,5 @@ Tests for Director 8.5 for Macintosh
 `film-loop-behavior-clicks.dir`: mouse events of behaviors in film loops, with `the clickOn`, `the rollOver`, `rollOver(N)`, `the mouseMember` and `the mouseChar`
 
 `wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event
+
+`key-behaviors.dir`: keys which the behaviors of an editable field keep, pass on or stop, also with a jump; the field ends with "acjlm"

@@ -324,3 +324,5 @@ Tests for Director 8 for Macintosh
 `film-loop-late.dir`: which frame of a film loop is shown when it begins in the third frame of another film loop
 
 `film-loop-puppet.dir`: which frame of a film loop is shown when a script puts it into a sprite and calls `updateStage`
+
+`key-behaviors.dir`: keys which the behaviors of an editable field keep, pass on or stop, also with a jump; the field ends with "acjlm"
