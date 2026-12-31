@@ -40,3 +40,5 @@ Tests for Director 8.5
 `flash-clicks.dir`: clicks on a Flash sprite without a script and on a sprite below it
 
 `flash-jumps.dir`: `go` in the events and links of a Flash movie, in lock step and with its own frame rate
+
+`field-hilite-sprites.dir`: in which sprites the `hilite` of a field is seen: with and without a sprite, another field, a bitmap or nothing in between, two sprites, hidden sprites
