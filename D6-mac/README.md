@@ -334,3 +334,5 @@ Tests for Director 6 for Macintosh
 `wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event
 
 `key-behaviors.dir`: keys which the behaviors of an editable field keep, pass on or stop, also with a jump; the field ends with "acjlm"
+
+`save-reopen.dir`: saves itself as `second.dir`, goes there, changes the name of a member, saves again, goes back and there once more: step 4 must write "changed"

@@ -326,3 +326,5 @@ Tests for Director 8 for Macintosh
 `film-loop-puppet.dir`: which frame of a film loop is shown when a script puts it into a sprite and calls `updateStage`
 
 `key-behaviors.dir`: keys which the behaviors of an editable field keep, pass on or stop, also with a jump; the field ends with "acjlm"
+
+`save-reopen.dir`: saves itself as `second.dir`, goes there, changes the name of a member, saves again, goes back and there once more: step 4 must write "changed"
