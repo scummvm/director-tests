@@ -386,3 +386,5 @@ Tests for Director 7 for Macintosh
 `same-names/same-names.dir`: files of the same name in two folders and next to the movie, written, listed and deleted with FileIO
 
 `field-hilite-text.dir`: what takes the `hilite` of a field away: `set the text of field`, `put into field`, another member or none in its sprite, a sprite which comes later; and where the text cursor is when the field is edited again
+
+`release-waits.dir`: who gets mouseUp when the script of mouseDown waits for the release, or changes what lies under the mouse

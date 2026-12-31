@@ -169,3 +169,5 @@
 `update-prepare.dir`: which handlers `updateStage` calls in startMovie, stepFrame, prepareFrame, enterFrame, exitFrame and endSprite
 
 `frame-hook.dir`: when the perFrameHook is called, with the actorList, `updateStage` and a transition
+
+`release-waits.dir`: who gets mouseUp when the script of mouseDown waits for the release, or changes what lies under the mouse
