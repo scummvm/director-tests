@@ -36,3 +36,5 @@ Tests for Director 8.5
 `flash-typing.dir`: typing into the texts of a Flash movie: letters, editing keys, selections, tab, `Selection` and its events
 
 `flash-tab.dir`: clicks and tabs between two fields and the texts of a Flash movie
+
+`flash-clicks.dir`: clicks on a Flash sprite without a script and on a sprite below it
