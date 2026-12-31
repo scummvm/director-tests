@@ -42,3 +42,5 @@ Tests for Director 8.5
 `flash-jumps.dir`: `go` in the events and links of a Flash movie, in lock step and with its own frame rate
 
 `field-hilite-sprites.dir`: in which sprites the `hilite` of a field is seen: with and without a sprite, another field, a bitmap or nothing in between, two sprites, hidden sprites
+
+`field-selection-property.dir`: `the selection of member` of fields together with `the selStart`, `the selEnd` and `hilite`, for edited and other fields
