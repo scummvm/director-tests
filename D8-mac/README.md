@@ -342,3 +342,5 @@ Tests for Director 8 for Macintosh
 `field-hilite-redraw.dir`: which changes take away the `hilite` of a field which is not edited: another sprite over it, the same place, text, font or color again, ink, member, visible
 
 `update-prepare.dir`: which handlers `updateStage` calls in startMovie, stepFrame, prepareFrame, enterFrame, exitFrame and endSprite
+
+`frame-hook.dir`: when the perFrameHook is called, with the actorList, `updateStage` and a transition

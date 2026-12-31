@@ -149,3 +149,5 @@ puppet-color.bin: the colors of sprites in empty channels before and after puppe
 `wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event
 
 `idle-time.dir`: `idle` always goes to frame 3, with 60 or 15 frames a second and a slow stepMovie: held there or not
+
+`frame-hook.dir`: when the perFrameHook is called, with the actorList, `updateStage` and a transition

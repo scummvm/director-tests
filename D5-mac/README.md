@@ -167,3 +167,5 @@
 `new-field-width.dir`: the size of fields and buttons made by `put into` and `new()`, before and after they get a text
 
 `update-prepare.dir`: which handlers `updateStage` calls in startMovie, stepFrame, prepareFrame, enterFrame, exitFrame and endSprite
+
+`frame-hook.dir`: when the perFrameHook is called, with the actorList, `updateStage` and a transition
