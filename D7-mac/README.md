@@ -358,3 +358,5 @@ Tests for Director 7 for Macintosh
 `key-behaviors.dir`: keys which the behaviors of an editable field keep, pass on or stop, also with a jump; the field ends with "acjlm"
 
 `save-reopen.dir`: saves itself as `second.dir`, goes there, changes the name of a member, saves again, goes back and there once more: step 4 must write "changed"
+
+`video-inks.dir`: a stopped film with all inks and blends, seven in each row: direct to stage (1), not direct (2 to 4), since 7 also as a member of the QuickTime Xtra, not direct (5) and direct (6)

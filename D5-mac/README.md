@@ -147,3 +147,5 @@
 `film-loop-updates.dir`: `updateStage` in a long handler: film loops stand still in Director 4 and go on in 5
 
 `wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event
+
+`video-inks.dir`: a stopped film with all inks and blends, seven in each row: direct to stage (1), not direct (2 to 4), since 7 also as a member of the QuickTime Xtra, not direct (5) and direct (6)

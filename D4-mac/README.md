@@ -162,3 +162,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `film-loop-clicks.dir`: mouse events of sprites in film loops, with `the clickOn`, `rollOver(N)`, `the mouseCast` and `the mouseChar`
 
 `wait-idle.dir`: `idle`, frame and mouse events while the tempo channel or `delay` waits, and `go` during that; it writes the half seconds and the number of `idle` (0, 1 or n) before each event
+
+`video-inks.dir`: a stopped film with all inks and blends, seven in each row: direct to stage (1), not direct (2 to 4), since 7 also as a member of the QuickTime Xtra, not direct (5) and direct (6)
