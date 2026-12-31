@@ -34,3 +34,5 @@ Tests for Director 8.5
 `transition-types-windows.dir`: plays the 52 types of score transitions, one after the other
 
 `flash-typing.dir`: typing into the texts of a Flash movie: letters, editing keys, selections, tab, `Selection` and its events
+
+`flash-tab.dir`: clicks and tabs between two fields and the texts of a Flash movie

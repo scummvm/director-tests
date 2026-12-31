@@ -15,3 +15,5 @@
 `japanese-names.dir`: which members are found by a name with other forms of its letters and kana, and which one of two such members. Every search has its own name, since Director remembers the results.
 
 `flash-typing.dir`: typing into the texts of a Flash movie: letters, editing keys, selections, tab, `Selection` and its events
+
+`flash-tab.dir`: clicks and tabs between two fields and the texts of a Flash movie
