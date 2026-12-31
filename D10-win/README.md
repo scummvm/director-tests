@@ -10,3 +10,5 @@ Tests for Director MX 2004 (10.1)
 `window-events.dir`: `openWindow`, `closeWindow`, `activateWindow`, `deactivateWindow`, `moveWindow` and `resizeWindow`, also for the stage
 
 `flash-objects.dir`: functions, objects and arrays of a Flash movie used by Lingo, `setCallback`, `newObject`, XML, `LoadVars` and shared objects
+
+`flash-typing.dir`: typing into the texts of a Flash movie: letters, editing keys, selections, tab, `Selection` and its events
