@@ -396,3 +396,5 @@ Tests for Director 8.5 for Macintosh
 `update-prepare.dir`: which handlers `updateStage` calls in startMovie, stepFrame, prepareFrame, enterFrame, exitFrame and endSprite
 
 `frame-hook.dir`: when the perFrameHook is called, with the actorList, `updateStage` and a transition
+
+`missing-folder.dir`: getNthFileNameInFolder() with folders which do not exist, paths without a name and indexes below 1
