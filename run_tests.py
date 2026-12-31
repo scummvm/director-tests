@@ -22,7 +22,7 @@ FOLDER = re.compile(r"D([\d.]+)-(mac|win|unit)$")
 VERSIONS = {"0": 20, "1": 100, "2": 200, "3": 300, "4": 400, "5": 500, "6": 600, "7": 700, "8": 800, "8.5": 850, "10": 1000, "11.5": 1150}
 # Written by "put" into the Message window
 TEXT = re.compile(r"^-- .*$", re.M)
-KEYS = {"folders", "pictures", "text", "input", "seconds", "version", "platform", "files", "checked", "differs", "seed", "language", "desktop"}
+KEYS = {"folders", "pictures", "text", "input", "seconds", "version", "platform", "files", "checked", "differs", "seed", "language", "truecolor", "desktop"}
 
 
 class Failure(Exception):
@@ -147,6 +147,8 @@ class Runner:
 			# Without the gamma correction, so the pictures have the colors of the original
 			f.write("[scummvm]\n\n[test]\nengineid=director\ngameid=director\ngamma_correction=false\nplatform=%s\npath=%s/game\nextrapath=%s\n" % (
 				"macintosh" if mac else "windows", work, os.path.join(self.options.source, "dists", "engine-data")))
+			if entry.getboolean("truecolor", False):
+				f.write("true_color=true\n")
 			if "language" in entry:
 				f.write("language=%s\n" % entry["language"])
 		return [self.options.scummvm, "--config=" + work + "/scummvm.ini", "--savepath=" + work + "/saves",
