@@ -346,3 +346,5 @@ Tests for Director 8 for Macintosh
 `frame-hook.dir`: when the perFrameHook is called, with the actorList, `updateStage` and a transition
 
 `missing-folder.dir`: getNthFileNameInFolder() with folders which do not exist, paths without a name and indexes below 1
+
+`same-names/same-names.dir`: files of the same name in two folders and next to the movie, written, listed and deleted with FileIO
