@@ -334,3 +334,5 @@ Tests for Director 8 for Macintosh
 `value-symbols.dir`: value() of numbers behind `#`, which stay numbers: `#5` is 5, `[#5, #6]` is `[5, 6]`
 
 `field-focus-blocked.dir`: sprites which keep the fields behind them from being edited: a bitmap with the editable flag, hidden and empty sprites
+
+`point-values.dir`: what points and rects keep: fractions, VOID, texts and lists
