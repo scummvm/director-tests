@@ -44,3 +44,5 @@ Tests for Director 8.5
 `field-hilite-sprites.dir`: in which sprites the `hilite` of a field is seen: with and without a sprite, another field, a bitmap or nothing in between, two sprites, hidden sprites
 
 `field-selection-property.dir`: `the selection of member` of fields together with `the selStart`, `the selEnd` and `hilite`, for edited and other fields
+
+`text-end.dir`: a text member with the end mark of its document and other data behind it, as Director 8 sometimes writes them
