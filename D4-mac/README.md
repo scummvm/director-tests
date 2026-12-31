@@ -184,3 +184,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `frame-hook.dir`: when the perFrameHook is called, with the actorList, `updateStage` and a transition
 
 `release-waits.dir`: who gets mouseUp when the script of mouseDown waits for the release, or changes what lies under the mouse
+
+`release-new-member.dir`: whose cast script gets mouseUp when the pressed sprite has got another member, with and without a script which waits

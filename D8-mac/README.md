@@ -352,3 +352,5 @@ Tests for Director 8 for Macintosh
 `field-hilite-text.dir`: what takes the `hilite` of a field away: `set the text of field`, `put into field`, another member or none in its sprite, a sprite which comes later; and where the text cursor is when the field is edited again
 
 `release-waits.dir`: who gets mouseUp when the script of mouseDown waits for the release, or changes what lies under the mouse
+
+`release-new-member.dir`: whose cast script gets mouseUp when the pressed sprite has got another member, with and without a script which waits
