@@ -354,3 +354,5 @@ Tests for Director 6 for Macintosh
 `field-hilite-redraw.dir`: which changes take away the `hilite` of a field which is not edited: another sprite over it, the same place, text, font or color again, ink, member, visible
 
 `key-characters.dir`: `the key` and `the keyCode` of Home, End, Insert, Page Up, Page Down, F1, F5, Enter of the keypad, Delete, left and a letter
+
+`new-field-width.dir`: the size of fields and buttons made by `put into` and `new()`, before and after they get a text
