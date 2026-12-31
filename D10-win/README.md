@@ -8,3 +8,5 @@ Tests for Director MX 2004 (10.1)
 `display-template.dir`: `the displayTemplate`, `mergeDisplayTemplate` and `mergeProps`, a movie saved with a changed template and opened in a window, `propList`
 
 `window-events.dir`: `openWindow`, `closeWindow`, `activateWindow`, `deactivateWindow`, `moveWindow` and `resizeWindow`, also for the stage
+
+`flash-objects.dir`: functions, objects and arrays of a Flash movie used by Lingo, `setCallback`, `newObject`, XML, `LoadVars` and shared objects
