@@ -380,3 +380,5 @@ Tests for Director 8.5 for Macintosh
 `video-below.dir`: pictures move over and under stopped films, the third one plays, the last one is not direct to stage: before 7 they leave holes
 
 `idle-time.dir`: `idle` always goes to frame 3, with 60 or 15 frames a second and a slow stepMovie: held there or not
+
+`value-symbols.dir`: value() of numbers behind `#`, which stay numbers: `#5` is 5, `[#5, #6]` is `[5, 6]`
