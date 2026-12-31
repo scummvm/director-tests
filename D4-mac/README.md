@@ -178,3 +178,5 @@ foreColor_blackrect_test: used to verify the default foreGround colors of sprite
 `field-hilite-redraw.dir`: which changes take away the `hilite` of a field which is not edited: another sprite over it, the same place, text, font or color again, ink, member, visible
 
 `key-characters.dir`: `the key` and `the keyCode` of Home, End, Insert, Page Up, Page Down, F1, F5, Enter of the keypad, Delete, left and a letter
+
+`update-prepare.dir`: which handlers `updateStage` calls in startMovie, stepFrame, prepareFrame, enterFrame, exitFrame and endSprite

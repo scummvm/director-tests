@@ -165,3 +165,5 @@
 `key-characters.dir`: `the key` and `the keyCode` of Home, End, Insert, Page Up, Page Down, F1, F5, Enter of the keypad, Delete, left and a letter
 
 `new-field-width.dir`: the size of fields and buttons made by `put into` and `new()`, before and after they get a text
+
+`update-prepare.dir`: which handlers `updateStage` calls in startMovie, stepFrame, prepareFrame, enterFrame, exitFrame and endSprite
