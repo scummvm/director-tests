@@ -23,3 +23,5 @@
 `flash-jumps.dir`: `go` in the events and links of a Flash movie, in lock step and with its own frame rate
 
 `flash-filters.dir`: the filters, blend modes, shapes and soft letters of Flash 8 in one picture
+
+`flash-bitmapdata.dir`: BitmapData, the geometry and filter classes of Flash 8, `newObject()` and `convert()`
