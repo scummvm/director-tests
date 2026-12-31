@@ -362,3 +362,5 @@ Tests for Director 7 for Macintosh
 `video-inks.dir`: a stopped film with all inks and blends, seven in each row: direct to stage (1), not direct (2 to 4), since 7 also as a member of the QuickTime Xtra, not direct (5) and direct (6)
 
 `video-below.dir`: pictures move over and under stopped films, the third one plays, the last one is not direct to stage: before 7 they leave holes
+
+`idle-time.dir`: `idle` always goes to frame 3, with 60 or 15 frames a second and a slow stepMovie: held there or not

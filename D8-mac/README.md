@@ -328,3 +328,5 @@ Tests for Director 8 for Macintosh
 `key-behaviors.dir`: keys which the behaviors of an editable field keep, pass on or stop, also with a jump; the field ends with "acjlm"
 
 `save-reopen.dir`: saves itself as `second.dir`, goes there, changes the name of a member, saves again, goes back and there once more: step 4 must write "changed"
+
+`idle-time.dir`: `idle` always goes to frame 3, with 60 or 15 frames a second and a slow stepMovie: held there or not
