@@ -336,3 +336,5 @@ Tests for Director 8 for Macintosh
 `field-focus-blocked.dir`: sprites which keep the fields behind them from being edited: a bitmap with the editable flag, hidden and empty sprites
 
 `point-values.dir`: what points and rects keep: fractions, VOID, texts and lists
+
+`field-hilite.dir`: `hilite` of parts of fields which are not edited: again, behind the end, with new text, font, place and color, in two sprites
