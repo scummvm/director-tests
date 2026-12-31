@@ -376,3 +376,5 @@ Tests for Director 8.5 for Macintosh
 `save-reopen.dir`: saves itself as `second.dir`, goes there, changes the name of a member, saves again, goes back and there once more: step 4 must write "changed"
 
 `video-inks.dir`: a stopped film with all inks and blends, seven in each row: direct to stage (1), not direct (2 to 4), since 7 also as a member of the QuickTime Xtra, not direct (5) and direct (6)
+
+`video-below.dir`: pictures move over and under stopped films, the third one plays, the last one is not direct to stage: before 7 they leave holes
