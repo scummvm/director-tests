@@ -1,0 +1,1 @@
+-- "1: folder 5 1 2: inner.dir path 1 cast 1 [inner.dir] end end inner.dir path 1 cast 1 [inner.dir] end 3: [alice] [copy.dir] [inner.dir] end 4: end 5: copy.dir path 1 cast 1 read words [copy.dir] [inner.dir] end 6: end 7: real-names.dir end 8: "

@@ -390,3 +390,5 @@ Tests for Director 7 for Macintosh
 `release-waits.dir`: who gets mouseUp when the script of mouseDown waits for the release, or changes what lies under the mouse
 
 `release-new-member.dir`: whose cast script gets mouseUp when the pressed sprite has got another member, with and without a script which waits
+
+`real-names/real-names.dir`: scripts see the real name of a folder with a letter outside ASCII, in the path of the movie and of a cast, also after saving there
