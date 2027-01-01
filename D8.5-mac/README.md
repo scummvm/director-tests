@@ -408,3 +408,5 @@ Tests for Director 8.5 for Macintosh
 `release-new-member.dir`: whose cast script gets mouseUp when the pressed sprite has got another member, with and without a script which waits
 
 `real-names/real-names.dir`: scripts see the real name of a folder with a letter outside ASCII, in the path of the movie and of a cast, also after saving there
+
+`pass-casts.dir`: `pass` of a handler in a movie script goes on to the movie scripts of the next cast
